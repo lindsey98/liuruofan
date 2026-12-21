@@ -38,18 +38,26 @@ redirect_from:
     I received my Ph.D. in Computer Science from NUS in 2024, under the supervision of
     <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>,
     and my B.S. in Statistics from NUS in 2020.
+    My work has been published at top-tier venues in security, software engineering, and machine learning,
+    including USENIX Security, ACM CCS, ISSTA, NeurIPS, and ICLR.
   </p>
   <p>
-    My research is about security in the age of AI. AI changes the threat landscape in two ways.
-    Attackers use <strong>AI as a weapon</strong> to produce convincing attacks at scale,
-    and AI systems themselves come <strong>under attack</strong> as people rely on them to act on their behalf.
+    My research is about security in the age of AI. AI is changing both who attacks and who gets attacked.
+    On one side, attackers use <strong>AI as a weapon</strong>. Generative models let them produce convincing
+    phishing pages, emails, and scams at almost no cost, faster than existing defenses can adapt.
+    On the other side, AI systems themselves come <strong>under attack</strong>. As people let AI agents read emails,
+    browse the web, and act on their behalf, attackers can manipulate these agents through the content they read.
+    I build defenses for both sides, and I care about turning them into systems that work in practice.
+    Our phishing detection systems have been deployed on live traffic at Singtel and integrated into the Huawei HarmonyOS browser.
   </p>
   <p id="research-interests">
     My research aims to protect both people and AI systems, specializing in two areas:
   </p>
   <ol>
-    <li><strong>AI Misuse (AI for Security)</strong>: Defending people against AI-powered attacks, such as phishing and online scams.</li>
-    <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.</li>
+    <li><strong>AI Misuse (AI for Security)</strong>: Defending people against AI-powered attacks, such as phishing and online scams.
+    I build detection systems that verify whether a website or a message really comes from who it claims to be, and explain the decision to users.</li>
+    <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.
+    I study how to make agents follow their users' instructions while safely handling untrusted content from the web, tools, and memory.</li>
   </ol>
   <p>
     <strong>Contact</strong>: <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
@@ -122,23 +130,6 @@ redirect_from:
       <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
       <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
       <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
-    <a href="images/guipilot.png" class="image-popup" title="GUIPilot"><img src="images/guipilot.png" alt="GUIPilot"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">ISSTA 2025</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Xiwen Teoh, Yun Lin, Guanjie Chen, Ruofei Ren, Denys Poshyvanyk, and Jin Song Dong.</span>
-    <span class="pub-title">GUIPilot: A Consistency-based Mobile GUI Testing Approach for Detecting Application-specific Bugs</span>
-    <div class="pub-links">
-      <a href="https://conf.researchr.org/details/issta-2025/issta-2025-papers/34/GUIPilot-A-Consistency-based-Mobile-GUI-Testing-Approach-for-Detecting-Application-s"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/code-philia/GUIPilot"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/code-philia/GUIPilot/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/GUIPilot?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://www.youtube.com/watch?v=V-MmsoIis_U"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
     </div>
   </div>
 </li>
