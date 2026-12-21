@@ -58,24 +58,6 @@ redirect_from:
     I also work on <strong>AI for Software Engineering</strong>, such as GUI testing and code search,
     and <strong>Explainable AI</strong>, such as debugging and visualizing how deep models learn.
   </p>
-
-  <div class="intro-zh" lang="zh-CN">
-    <p>
-      我目前是新加坡国立大学 (NUS) 计算机系的 Research Fellow，将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授。我于 2024 年在 NUS 获得计算机科学博士学位，导师是 <a href="https://www.comp.nus.edu.sg/~dongjs/">Jin Song Dong 教授</a>，2020 年在 NUS 获得统计学学士学位。我的工作发表在安全、软件工程和机器学习领域的顶级会议上，包括 USENIX Security、ACM CCS、ISSTA、NeurIPS 和 ICLR。
-    </p>
-    <p>
-      我的研究关注 AI 时代的安全问题。AI 同时改变了攻击者和被攻击的对象。一方面，攻击者把 <strong>AI 当作武器</strong>。生成式模型让他们能以极低成本批量制造以假乱真的钓鱼网页、邮件和骗局，速度超过现有防御的更新。另一方面，<strong>AI 系统自身也成为攻击目标</strong>。当人们让 AI agent 代替自己阅读邮件、浏览网页和执行操作时，攻击者可以通过 agent 读到的内容来操纵它。我为这两类问题构建防御，并重视让研究成果在真实环境中落地。我们的钓鱼检测系统已部署在 Singtel 的线上流量中，并集成进华为鸿蒙浏览器。
-    </p>
-    <p>我的研究目标是同时保护人和 AI 系统，主要有两个方向：</p>
-    <ol>
-      <li><strong>AI 滥用 (AI for Security)</strong>：保护用户免受 AI 驱动的攻击，例如钓鱼和网络诈骗。我构建检测系统来核实一个网站或一条消息是否真的来自它所声称的身份，并向用户解释判断依据。</li>
-      <li><strong>AI 安全 (Security for AI)</strong>：保护 AI 模型和 agent 免受操纵类攻击，例如提示注入。我研究如何让 agent 忠实执行用户指令，同时安全地处理来自网页、工具和记忆的不可信内容。</li>
-    </ol>
-    <p>
-      此外，我也从事 <strong>AI for Software Engineering</strong> (如 GUI 测试和代码搜索) 和 <strong>Explainable AI</strong> (如调试和可视化深度模型的学习过程) 方面的研究。
-    </p>
-  </div>
-
   <p>
     <strong>Contact</strong>: liu.ruofan16@u[dot]nus[dot]edu
   </p>
@@ -109,23 +91,12 @@ redirect_from:
       <a href="https://gc.sjtu.edu.cn/?p=69963">graduate admissions page</a> for the application process and deadlines.
     </p>
     <hr class="openings-divider">
-    <div lang="zh-CN">
-      <p>
-        <strong>我将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授。</strong>
-        欢迎有自驱力的同学加入，一起做<strong>网络反诈</strong>和 <strong>AI agent 安全</strong>方向的研究 (见上文<a href="#research-interests">研究方向</a>)。
-      </p>
-      <p><strong>招生对象。</strong>招收<strong>硕士生</strong>和<strong>博士生</strong>，欢迎留学生申请。</p>
-      <p><strong>基本要求。</strong></p>
-      <ul>
-        <li>计算机、网络空间安全、软件工程、自动化、通信、数学统计等相关专业。</li>
-        <li>有扎实的编程基础 (Python)，了解机器学习或深度学习。</li>
-        <li>对大模型、Agent 安全有兴趣，愿意动手做实验。</li>
-        <li>对科研有热情，有良好的英文阅读与写作能力。</li>
-      </ul>
-      <p>
-        <strong>申请方式。</strong>请发邮件至 liu.ruofan16@u[dot]nus[dot]edu，标题写 <strong>[Prospective Student] 姓名</strong>，并附上简历、成绩单，以及一段说明你感兴趣的研究方向和原因的文字。正式录取需通过上海交通大学 Global College 的招生流程，具体流程和截止时间见 Global College 官网的<a href="https://gc.sjtu.edu.cn/?p=69963">研究生招生页面</a>。
-      </p>
-    </div>
+    <p lang="zh-CN">
+      <strong>招生信息。</strong>我将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授，
+      招收<strong>硕士生</strong>和<strong>博士生</strong>，研究方向为网络反诈和 AI agent 安全，欢迎留学生申请。
+      有意者请将简历和成绩单发至 liu.ruofan16@u[dot]nus[dot]edu，标题写 [Prospective Student] 姓名。
+      录取流程见 Global College 官网的<a href="https://gc.sjtu.edu.cn/?p=69963">研究生招生页面</a>。
+    </p>
   </div>
 </section>
 
