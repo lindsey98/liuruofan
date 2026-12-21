@@ -156,23 +156,6 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/PhishLLM.png" class="image-popup" title="PhishLLM"><img src="images/PhishLLM.png" alt="PhishLLM"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2024</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Xiwen Teoh, Gongshen Liu, Zhiyong Huang, and Jin Song Dong.</span>
-    <span class="pub-title">Less Defined Knowledge and More True Alarms: Reference-based Phishing Detection without a Pre-defined Reference List</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/usenixsecurity24-liu-ruofan.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/code-philia/PhishLLM/"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/code-philia/PhishLLM/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/PhishLLM?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://youtu.be/FwnLaJ-wglA?si=ruEkPpsR8waWC1Jn"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
     <a href="images/phishdecloaker-thumb.png" class="image-popup" title="PhishDecloaker"><img src="images/phishdecloaker-thumb.png" alt="PhishDecloaker"></a>
   </div>
   <div class="pub-info">
@@ -184,23 +167,6 @@ redirect_from:
       <a href="https://github.com/code-philia/PhishDecloaker"><i class="fa fa-github"></i>Code</a>
       <a class="star-badge-link" href="https://github.com/code-philia/PhishDecloaker/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/PhishDecloaker?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
       <a href="https://x.com/llmhyy/status/1801445397321420979"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
-    <a href="images/dynaphish-thumb.png" class="image-popup" title="DynaPhish"><img src="images/dynaphish-thumb.png" alt="DynaPhish"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2023</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Yifan Zhang, Penn Han Lee, and Jin Song Dong.</span>
-    <span class="pub-title">Knowledge Expansion and Counterfactual Interaction for Reference-Based Phishing Detection</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/usenixsecurity23-liu-ruofan.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/code-philia/Dynaphish"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/code-philia/Dynaphish/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/Dynaphish?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://youtu.be/L-JrFWSnss0?si=eRiHFl5tkAq4VavB"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
     </div>
   </div>
 </li>
