@@ -38,18 +38,26 @@ redirect_from:
     I received my Ph.D. in Computer Science from NUS in 2024, under the supervision of
     <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>,
     and my B.S. in Statistics from NUS in 2020.
+    My work has been published at top-tier venues in security, software engineering, and machine learning,
+    including USENIX Security, ACM CCS, ISSTA, NeurIPS, and ICLR.
   </p>
   <p>
-    My research is about security in the age of AI. AI changes the threat landscape in two ways.
-    Attackers use <strong>AI as a weapon</strong> to produce convincing attacks at scale,
-    and AI systems themselves come <strong>under attack</strong> as people rely on them to act on their behalf.
+    My research is about security in the age of AI. AI is changing both who attacks and who gets attacked.
+    On one side, attackers use <strong>AI as a weapon</strong>. Generative models let them produce convincing
+    phishing pages, emails, and scams at almost no cost, faster than existing defenses can adapt.
+    On the other side, AI systems themselves come <strong>under attack</strong>. As people let AI agents read emails,
+    browse the web, and act on their behalf, attackers can manipulate these agents through the content they read.
+    I build defenses for both sides, and I care about turning them into systems that work in practice.
+    Our phishing detection systems have been deployed on live traffic at Singtel and integrated into the Huawei HarmonyOS browser.
   </p>
   <p id="research-interests">
     My research aims to protect both people and AI systems, specializing in two areas:
   </p>
   <ol>
-    <li><strong>AI Misuse (AI for Security)</strong>: Defending people against AI-powered attacks, such as phishing and online scams.</li>
-    <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.</li>
+    <li><strong>AI Misuse (AI for Security)</strong>: Defending people against AI-powered attacks, such as phishing and online scams.
+    I build detection systems that verify whether a website or a message really comes from who it claims to be, and explain the decision to users.</li>
+    <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.
+    I study how to make agents follow their users' instructions while safely handling untrusted content from the web, tools, and memory.</li>
   </ol>
   <p>
     <strong>Contact</strong>: <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
