@@ -68,31 +68,40 @@ redirect_from:
   <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-800%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
 </section>
 
-<section class="profile-section openings">
+<section class="profile-section openings" id="openings">
   <h2>🎓 Openings</h2>
   <div class="openings-box">
     <p>
-      <strong>I am looking for self-motivated students to work with me</strong> on
+      <strong>I will be joining the Global College at Shanghai Jiao Tong University (SJTU) in February 2027.</strong>
+      I am looking for self-motivated students to work with me on
       <strong>online anti-fraud</strong> and <strong>AI agent security</strong>
       (see <a href="#research-interests">research areas</a> above).
-      Students with a background in security, machine learning, or software engineering are all welcome.
     </p>
-    <p>
-      If you are interested, please email me at <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
-      with the subject line <strong>[Prospective Student] Your Name</strong>, and include:
-    </p>
+    <p><strong>Positions.</strong> I have openings for:</p>
     <ul>
-      <li>your CV and transcript,</li>
-      <li>a short note on which research area interests you and why,</li>
-      <li>any prior research or project experience, such as papers, code, or reports.</li>
+      <li>Master's students,</li>
+      <li>international students,</li>
+      <li>Ph.D. students starting in Summer 2027.</li>
     </ul>
+    <p><strong>Requirements.</strong></p>
+    <ul>
+      <li>A major in computer science, cyberspace security, software engineering, automation, communications, mathematics, statistics, or a related field.</li>
+      <li>Solid programming skills in Python, and familiarity with machine learning or deep learning.</li>
+      <li>Interest in large language models and agent security, and willingness to run hands-on experiments.</li>
+      <li>Passion for research, and good English reading and writing skills.</li>
+    </ul>
+    <p>
+      <strong>How to apply.</strong> Please email me at <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
+      with the subject line <strong>[Prospective Student] Your Name</strong>, and include your CV, your transcript,
+      and a short note on which research area interests you and why.
+    </p>
   </div>
 </section>
 
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
-    <li><em>2026.12</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">research areas</a>.</li>
+    <li><em>2026.12</em> &mdash; I will be joining the Global College at Shanghai Jiao Tong University in February 2027, and I am looking for Master's and Ph.D. students. See <a href="#openings">Openings</a>.</li>
     <li><em>2026.12</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
     <li><em>2026.08</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026.06</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
