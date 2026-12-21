@@ -121,12 +121,33 @@ redirect_from:
 <section class="profile-section publications">
 <h2>📝 Selected Publications</h2>
 
+<h3 class="pub-group">AI Security (Security for AI)</h3>
+<ul class="pub-list">
+
+<li class="pub-item">
+  <div class="pub-thumb">
+    <a href="images/drip-teaser.gif" class="image-popup" title="DRIP"><img src="images/drip-teaser.gif" alt="DRIP"></a>
+  </div>
+  <div class="pub-info">
+    <span class="pub-venue">ACM CCS 2026</span>
+    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Zhiyong Huang, and Jin Song Dong.</span>
+    <span class="pub-title">DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion</span>
+    <div class="pub-links">
+      <a href="{{ base_path }}/files/DRIP_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
+      <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
+      <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
+      <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
+    </div>
+  </div>
+</li>
+
+</ul>
 <h3 class="pub-group">AI Misuse (AI for Security)</h3>
 <ul class="pub-list">
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/pimref-teaser.png" class="image-popup" title="PimRef"><img src="images/pimref-teaser.png" alt="PimRef"></a>
+    <a href="images/pimref-teaser.gif" class="image-popup" title="PimRef"><img src="images/pimref-teaser.gif" alt="PimRef"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">ACM CCS 2026</span>
@@ -137,21 +158,6 @@ redirect_from:
       <a href="{{ base_path }}/files/Pimref_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
       <a href="https://github.com/lindsey98/PhishEmail"><i class="fa fa-github"></i>Code</a>
       <a class="star-badge-link" href="https://github.com/lindsey98/PhishEmail/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PhishEmail?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
-    <a href="images/halligan-teaser.png" class="image-popup" title="Halligan"><img src="images/halligan-teaser.png" alt="Halligan"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2025</span>
-    <span class="pub-authors">Xiwen Teoh, Yun Lin, Siqi Li, <b>Ruofan Liu</b>, Avi Sollomoni, Yaniv Harel, and Jin Song Dong.</span>
-    <span class="pub-title">Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://zenodo.org/records/15580923"><i class="fa fa-code"></i>Code</a>
     </div>
   </div>
 </li>
@@ -190,30 +196,25 @@ redirect_from:
   </div>
 </li>
 
-</ul>
-
-<h3 class="pub-group">AI Security (Security for AI)</h3>
-<ul class="pub-list">
-
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/drip-teaser.png" class="image-popup" title="DRIP"><img src="images/drip-teaser.png" alt="DRIP"></a>
+    <a href="images/halligan-teaser.png" class="image-popup" title="Halligan"><img src="images/halligan-teaser.png" alt="Halligan"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-venue">ACM CCS 2026</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Zhiyong Huang, and Jin Song Dong.</span>
-    <span class="pub-title">DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion</span>
+    <span class="pub-venue">USENIX Security 2025</span>
+    <span class="pub-authors">Xiwen Teoh, Yun Lin, Siqi Li, <b>Ruofan Liu</b>, Avi Sollomoni, Yaniv Harel, and Jin Song Dong.</span>
+    <span class="pub-title">Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model</span>
     <div class="pub-links">
-      <a href="{{ base_path }}/files/DRIP_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
-      <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
+      <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
+      <a href="https://zenodo.org/records/15580923"><i class="fa fa-code"></i>Code</a>
     </div>
   </div>
 </li>
 
 </ul>
+
 <p style="font-size: 0.92em;">See the <a href="{{ base_path }}/publications/">full list of publications</a>.</p>
+
 </section>
 
 <section class="profile-section awards">
