@@ -128,23 +128,6 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/guipilot.png" class="image-popup" title="GUIPilot"><img src="images/guipilot.png" alt="GUIPilot"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">ISSTA 2025</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Xiwen Teoh, Yun Lin, Guanjie Chen, Ruofei Ren, Denys Poshyvanyk, and Jin Song Dong.</span>
-    <span class="pub-title">GUIPilot: A Consistency-based Mobile GUI Testing Approach for Detecting Application-specific Bugs</span>
-    <div class="pub-links">
-      <a href="https://conf.researchr.org/details/issta-2025/issta-2025-papers/34/GUIPilot-A-Consistency-based-Mobile-GUI-Testing-Approach-for-Detecting-Application-s"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/code-philia/GUIPilot"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/code-philia/GUIPilot/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/GUIPilot?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://www.youtube.com/watch?v=V-MmsoIis_U"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
     <a href="images/phishllm-thumb.png" class="image-popup" title="PhishLLM"><img src="images/phishllm-thumb.png" alt="PhishLLM"></a>
   </div>
   <div class="pub-info">
