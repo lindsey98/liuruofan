@@ -73,15 +73,6 @@ redirect_from:
   </div>
 </section>
 
-<section class="profile-section education">
-<h2>📚 Education</h2>
-  <ul>
-  <li><em>2024.10 – Present.</em> Research Fellow in Computer Science, National University of Singapore (NUS). Research interest: AI for Web Security and LLM Security.</li>
-  <li><em>2021.01 – 2024.10.</em> Ph.D. in Computer Science, National University of Singapore (NUS). Supervisor: <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>. Best PhD Thesis Honourable Mention.</li>
-  <li><em>2016.08 – 2020.06.</em> B.S. in Statistics, National University of Singapore (NUS). GPA 4.98/5.0, ranked 1st in the cohort. FYP Supervisor: <a href="https://alexxthiery.github.io/">Prof. Alexandre Thiéry</a>.</li>
-  </ul>
-</section>
-
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
