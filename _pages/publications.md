@@ -96,7 +96,7 @@ author_profile: true
             <li><strong>Ruofan Liu</strong>, Yun Lin, Xianglin Yang, and Jin Song Dong.
             "Debugging and Explaining Metric Learning Approaches: An Influence Function Based Perspective."
             <em>Neural Information Processing Systems (NeurIPS) 2022.</em>
-            <a href="http://linyun.info/publications/neurips22.pdf">[Paper]</a>
+            <a href="https://papers.neurips.cc/paper_files/paper/2022/hash/3322a9a72a1707de14badd5e552ff466-Abstract-Conference.html">[Paper]</a>
             <a href="https://github.com/lindsey98/Influence_function_metric_learning">[Code]</a>
             <a href="https://sites.google.com/view/empirical-influence-function/">[Website]</a>
             <a href="https://recorder-v3.slideslive.com/?share=71990&s=9d4e64bb-8057-4725-a30c-0f753fa89ee4">[Video]</a>
@@ -104,7 +104,7 @@ author_profile: true
             <li>Xianglin Yang, Yun Lin, <strong>Ruofan Liu</strong>, and Jin Song Dong.
             "Temporality Spatialization: A Scalable and Faithful Time-Travelling Visualization for Deep Classifier Training."
             <em>International Joint Conference on Artificial Intelligence (IJCAI) 2022.</em>
-            <a href="http://linyun.info/publications/ijcai22.pdf">[Paper]</a>
+            <a href="https://www.ijcai.org/proceedings/2022/558">[Paper]</a>
             <a href="https://github.com/xianglinyang/SingleVisualization">[Code]</a>
             <a href="https://sites.google.com/view/timevis/home">[Website]</a>
             </li>
@@ -118,7 +118,7 @@ author_profile: true
             <li>Xianglin Yang, Yun Lin, <strong>Ruofan Liu</strong>, Zhenfeng He, Chao Wang, Jin Song Dong, and Hong Mei.
             "DeepVisualInsight: Time-Travelling Visualization for Spatio-Temporal Causality of Deep Classification Training."
             <em>Association for the Advancement of Artificial Intelligence (AAAI) 2022.</em>
-            <a href="http://linyun.info/publications/deepvisualinsight-aaai22.pdf">[Paper]</a>
+            <a href="https://ojs.aaai.org/index.php/AAAI/article/view/20473">[Paper]</a>
             <a href="https://github.com/xianglinyang/DeepVisualInsight">[Code]</a>
             <a href="https://sites.google.com/view/deepvisualinsight/home">[Website]</a>
             <a href="https://recorder-v3.slideslive.com/?share=57789&s=e8f4c2ef-76e9-48be-89a0-76b2ca201a27">[Video]</a>
