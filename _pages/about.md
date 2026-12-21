@@ -58,6 +58,10 @@ redirect_from:
     <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.
     I study how to make agents follow their users' instructions while safely handling untrusted content from the web, tools, and memory.</li>
   </ol>
+  <div class="vision-figs">
+    <img src="images/vision-ai-misuse.png" alt="AI Misuse: attackers use the agent as a weapon">
+    <img src="images/vision-ai-security.png" alt="AI Security: attackers target the agent">
+  </div>
   <p>
     I also work on <strong>AI for Software Engineering</strong>, such as GUI testing and code search,
     and <strong>Explainable AI</strong>, such as debugging and visualizing how deep models learn.
@@ -198,7 +202,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/halligan-teaser.png" class="image-popup" title="Halligan"><img src="images/halligan-teaser.png" alt="Halligan"></a>
+    <a href="images/halligan-teaser.gif" class="image-popup" title="Halligan"><img src="images/halligan-teaser.gif" alt="Halligan"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">USENIX Security 2025</span>
