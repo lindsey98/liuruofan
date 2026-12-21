@@ -94,6 +94,7 @@ redirect_from:
     <p lang="zh-CN">
       <strong>招生信息。</strong>我将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授，
       招收<strong>硕士生</strong>和<strong>博士生</strong>，研究方向为网络反诈和 AI agent 安全，欢迎留学生申请。
+      希望你来自计算机、网络空间安全、软件工程、数学统计等相关专业，有扎实的 Python 编程基础，了解机器学习，并对大模型和 Agent 安全有兴趣。
       有意者请将简历和成绩单发至 liu.ruofan16@u[dot]nus[dot]edu，标题写 [Prospective Student] 姓名。
       录取流程见 Global College 官网的<a href="https://gc.sjtu.edu.cn/?p=69963">研究生招生页面</a>。
     </p>
