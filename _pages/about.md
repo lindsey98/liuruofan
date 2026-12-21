@@ -76,7 +76,7 @@ redirect_from:
       (see <a href="#research-interests">research areas</a> above).
     </p>
     <p>
-      <strong>Positions.</strong> I have openings for <strong>Master's students</strong> and <strong>Ph.D. students</strong>.
+      <strong>Positions.</strong> I have openings for <strong>Master's students</strong> and <strong>Ph.D. students</strong> (Ph.D. admission starts from Summer 2027).
       International students are welcome.
     </p>
     <p><strong>Requirements.</strong></p>
@@ -96,7 +96,7 @@ redirect_from:
     <hr class="openings-divider">
     <p lang="zh-CN">
       <strong>招生信息。</strong>我将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授，
-      招收<strong>硕士生</strong>和<strong>博士生</strong>，研究方向为网络反诈和 AI agent 安全，欢迎留学生申请。
+      招收<strong>硕士生</strong>和<strong>博士生</strong> (博士生自 2027 年夏季入学)，研究方向为网络反诈和 AI agent 安全，欢迎留学生申请。
       希望你来自计算机、网络空间安全、软件工程、数学统计等相关专业，有扎实的 Python 编程基础，了解机器学习，并对大模型和 Agent 安全有兴趣。
       有意者请将简历和成绩单发至 liu.ruofan16@u[dot]nus[dot]edu，标题写 [Prospective Student] 姓名。
       录取流程见 Global College 官网的<a href="https://gc.sjtu.edu.cn/?p=69963">研究生招生页面</a>。
@@ -124,7 +124,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/pimref-thumb.png" class="image-popup" title="PimRef"><img src="images/pimref-thumb.png" alt="PimRef"></a>
+    <a href="images/pimref-teaser.png" class="image-popup" title="PimRef"><img src="images/pimref-teaser.png" alt="PimRef"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">ACM CCS 2026</span>
@@ -141,7 +141,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/halligan-thumb.png" class="image-popup" title="Halligan"><img src="images/halligan-thumb.png" alt="Halligan"></a>
+    <a href="images/halligan-teaser.png" class="image-popup" title="Halligan"><img src="images/halligan-teaser.png" alt="Halligan"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">USENIX Security 2025</span>
@@ -150,57 +150,6 @@ redirect_from:
     <div class="pub-links">
       <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
       <a href="https://zenodo.org/records/15580923"><i class="fa fa-code"></i>Code</a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
-    <a href="images/phishllm-thumb.png" class="image-popup" title="PhishLLM"><img src="images/phishllm-thumb.png" alt="PhishLLM"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2024</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Xiwen Teoh, Gongshen Liu, Zhiyong Huang, and Jin Song Dong.</span>
-    <span class="pub-title">Less Defined Knowledge and More True Alarms: Reference-based Phishing Detection without a Pre-defined Reference List</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/usenixsecurity24-liu-ruofan.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/code-philia/PhishLLM/"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/code-philia/PhishLLM/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/PhishLLM?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://youtu.be/FwnLaJ-wglA?si=ruEkPpsR8waWC1Jn"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
-    <a href="images/phishdecloaker-thumb.png" class="image-popup" title="PhishDecloaker"><img src="images/phishdecloaker-thumb.png" alt="PhishDecloaker"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2024</span>
-    <span class="pub-authors">Xiwen Teoh, Yun Lin, <b>Ruofan Liu</b>, Zhiyong Huang and Jin Song Dong.</span>
-    <span class="pub-title">PhishDecloaker: Detecting CAPTCHA-cloaked Phishing Websites via Hybrid Vision-based Interactive Models</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/usenixsecurity24-teoh.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/code-philia/PhishDecloaker"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/code-philia/PhishDecloaker/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/PhishDecloaker?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://x.com/llmhyy/status/1801445397321420979"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
-    </div>
-  </div>
-</li>
-
-<li class="pub-item">
-  <div class="pub-thumb">
-    <a href="images/dynaphish-thumb.png" class="image-popup" title="DynaPhish"><img src="images/dynaphish-thumb.png" alt="DynaPhish"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2023</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Yifan Zhang, Penn Han Lee, and Jin Song Dong.</span>
-    <span class="pub-title">Knowledge Expansion and Counterfactual Interaction for Reference-Based Phishing Detection</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/usenixsecurity23-liu-ruofan.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/code-philia/Dynaphish"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/code-philia/Dynaphish/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/Dynaphish?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://youtu.be/L-JrFWSnss0?si=eRiHFl5tkAq4VavB"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
     </div>
   </div>
 </li>
@@ -246,7 +195,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/drip-thumb.png" class="image-popup" title="DRIP"><img src="images/drip-thumb.png" alt="DRIP"></a>
+    <a href="images/drip-teaser.png" class="image-popup" title="DRIP"><img src="images/drip-teaser.png" alt="DRIP"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">ACM CCS 2026</span>
