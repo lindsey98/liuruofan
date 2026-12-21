@@ -19,22 +19,17 @@ redirect_from:
 <header class="site-hero">
     <h1>Ruofan Liu (刘若凡)</h1>
     <p class="site-hero__subtitle">Research Fellow in Computer Science, National University of Singapore</p>
+    <p class="site-hero__subtitle">Incoming Tenure-track Associate Professor, Global College, Shanghai Jiao Tong University</p>
     <p class="site-hero__links">
       <a href="{{ base_path }}/files/Ruofan_Liu_CV.pdf"><i class="fa fa-file-pdf"></i> Curriculum Vitae</a>
-      &nbsp;·&nbsp;
-      <a href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&hl=en"><i class="fa fa-graduation-cap"></i> Google Scholar</a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/lindsey98/"><i class="fa fa-github"></i> GitHub</a>
-      &nbsp;·&nbsp;
-      <a href="https://orcid.org/0009-0002-9440-3152"><i class="fa fa-id-badge"></i> ORCID</a>
-      &nbsp;·&nbsp;
-      <a href="mailto:liu.ruofan16@u.nus.edu"><i class="fa fa-envelope"></i> Email</a>
     </p>
 </header>
 
 <section class="intro">
   <p>
     I am a Research Fellow in Computer Science at the National University of Singapore (NUS).
+    I will be joining the <a href="https://gc.sjtu.edu.cn/">Global College at Shanghai Jiao Tong University (SJTU)</a>
+    as a tenure-track Associate Professor in February 2027.
     I received my Ph.D. in Computer Science from NUS in 2024, under the supervision of
     <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>,
     and my B.S. in Statistics from NUS in 2020.
@@ -60,26 +55,48 @@ redirect_from:
     I study how to make agents follow their users' instructions while safely handling untrusted content from the web, tools, and memory.</li>
   </ol>
   <p>
-    <strong>Contact</strong>: <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
+    I also work on <strong>AI for Software Engineering</strong>, such as GUI testing and code search,
+    and <strong>Explainable AI</strong>, such as debugging and visualizing how deep models learn.
+  </p>
+  <p>
+    <strong>Contact</strong>: liu.ruofan16@u[dot]nus[dot]edu
   </p>
 </section>
 
-<section class="stats-bar">
-  <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-800%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
-</section>
-
-<section class="profile-section openings">
+<section class="profile-section openings" id="openings">
   <h2>🎓 Openings</h2>
   <div class="openings-box">
     <p>
-      <strong>I am looking for self-motivated students to work with me</strong> on
+      <strong>I will be joining the Global College at Shanghai Jiao Tong University (SJTU) as a tenure-track Associate Professor in February 2027.</strong>
+      I am looking for self-motivated students to work with me on
       <strong>online anti-fraud</strong> and <strong>AI agent security</strong>
       (see <a href="#research-interests">research areas</a> above).
-      Students with a background in security, machine learning, or software engineering are all welcome.
     </p>
     <p>
-      If you are interested, please email me at <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
-      with your CV and transcript, and a short note on the topics you would like to work on.
+      <strong>Positions.</strong> I have openings for <strong>Master's students</strong> and <strong>Ph.D. students</strong>.
+      International students are welcome.
+    </p>
+    <p><strong>Requirements.</strong></p>
+    <ul>
+      <li>A major in computer science, cyberspace security, software engineering, automation, communications, mathematics, statistics, or a related field.</li>
+      <li>Solid programming skills in Python, and familiarity with machine learning or deep learning.</li>
+      <li>Interest in large language models and agent security, and willingness to run hands-on experiments.</li>
+      <li>Passion for research, and good English reading and writing skills.</li>
+    </ul>
+    <p>
+      <strong>How to apply.</strong> Please email me at liu.ruofan16@u[dot]nus[dot]edu
+      with the subject line <strong>[Prospective Student] Your Name</strong>, and include your CV, your transcript,
+      and a short note on which research area interests you and why.
+      Admission itself goes through SJTU Global College. Please see its official
+      <a href="https://gc.sjtu.edu.cn/?p=69963">graduate admissions page</a> for the application process and deadlines.
+    </p>
+    <hr class="openings-divider">
+    <p lang="zh-CN">
+      <strong>招生信息。</strong>我将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授，
+      招收<strong>硕士生</strong>和<strong>博士生</strong>，研究方向为网络反诈和 AI agent 安全，欢迎留学生申请。
+      希望你来自计算机、网络空间安全、软件工程、数学统计等相关专业，有扎实的 Python 编程基础，了解机器学习，并对大模型和 Agent 安全有兴趣。
+      有意者请将简历和成绩单发至 liu.ruofan16@u[dot]nus[dot]edu，标题写 [Prospective Student] 姓名。
+      录取流程见 Global College 官网的<a href="https://gc.sjtu.edu.cn/?p=69963">研究生招生页面</a>。
     </p>
   </div>
 </section>
@@ -87,17 +104,18 @@ redirect_from:
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
-    <li><em>2026</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">research areas</a>.</li>
-    <li><em>2026</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
-    <li><em>2026</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
-    <li><em>2026</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
-    <li><em>2026</em> &mdash; Our paper <em>"XSearch: Explainable Code Search via Concept-to-Code Alignment"</em> is accepted at ISSTA 2026!</li>
+    <li><em>2026.12</em> &mdash; I will be joining the Global College at Shanghai Jiao Tong University as a tenure-track Associate Professor in February 2027, and I am looking for Master's and Ph.D. students. See <a href="#openings">Openings</a>.</li>
+    <li><em>2026.12</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
+    <li><em>2026.08</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
+    <li><em>2026.06</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
+    <li><em>2026.06</em> &mdash; Our paper <em>"XSearch: Explainable Code Search via Concept-to-Code Alignment"</em> is accepted at ISSTA 2026!</li>
   </ul>
 </section>
 
 <section class="profile-section publications">
 <h2>📝 Selected Publications</h2>
 
+<h3 class="pub-group">AI Misuse (AI for Security)</h3>
 <ul class="pub-list">
 
 <li class="pub-item">
@@ -119,17 +137,15 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/drip-thumb.png" class="image-popup" title="DRIP"><img src="images/drip-thumb.png" alt="DRIP"></a>
+    <a href="images/halligan-thumb.png" class="image-popup" title="Halligan"><img src="images/halligan-thumb.png" alt="Halligan"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-venue">ACM CCS 2026</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Zhiyong Huang, and Jin Song Dong.</span>
-    <span class="pub-title">DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion</span>
+    <span class="pub-venue">USENIX Security 2025</span>
+    <span class="pub-authors">Xiwen Teoh, Yun Lin, Siqi Li, <b>Ruofan Liu</b>, Avi Sollomoni, Yaniv Harel, and Jin Song Dong.</span>
+    <span class="pub-title">Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model</span>
     <div class="pub-links">
-      <a href="{{ base_path }}/files/DRIP_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
-      <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
+      <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
+      <a href="https://zenodo.org/records/15580923"><i class="fa fa-code"></i>Code</a>
     </div>
   </div>
 </li>
@@ -208,7 +224,7 @@ redirect_from:
   </div>
   <div class="pub-info">
     <span class="pub-venue">USENIX Security 2021</span>
-    <span class="pub-authors">Yun Lin#, <b>Ruofan Liu</b>#, Dinil Mon Divakaran, Jun Yang Ng, Qing Zhou Chan, Yiwen Lu, Yuxuan Si, Fan Zhang, Jin Song Dong.</span>
+    <span class="pub-authors">Yun Lin*, <b>Ruofan Liu</b>*, Dinil Mon Divakaran, Jun Yang Ng, Qing Zhou Chan, Yiwen Lu, Yuxuan Si, Fan Zhang, Jin Song Dong.</span>
     <span class="pub-title">Phishpedia: A Hybrid Deep Learning Based Approach to Visually Identify Phishing Webpages</span>
     <div class="pub-links">
       <a href="https://www.usenix.org/system/files/sec21-lin.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
@@ -220,26 +236,42 @@ redirect_from:
 </li>
 
 </ul>
+
+<h3 class="pub-group">AI Security (Security for AI)</h3>
+<ul class="pub-list">
+
+<li class="pub-item">
+  <div class="pub-thumb">
+    <a href="images/drip-thumb.png" class="image-popup" title="DRIP"><img src="images/drip-thumb.png" alt="DRIP"></a>
+  </div>
+  <div class="pub-info">
+    <span class="pub-venue">ACM CCS 2026</span>
+    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Zhiyong Huang, and Jin Song Dong.</span>
+    <span class="pub-title">DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion</span>
+    <div class="pub-links">
+      <a href="{{ base_path }}/files/DRIP_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
+      <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
+      <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
+      <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
+    </div>
+  </div>
+</li>
+
+</ul>
 <p style="font-size: 0.92em;">See the <a href="{{ base_path }}/publications/">full list of publications</a>.</p>
 </section>
 
 <section class="profile-section awards">
 <h2>🏆 Awards</h2>
   <ul>
-  <li><em>2025.</em> CAICT (China Academy of Information and Communications Technology) — Outstanding Case, 1st "Intelligent Software Testing Pioneer" Program <br> 中国信息通信研究院"首届智能化软件测试领航者典型案例"</li>
-  <li><em>2025.</em> CCF ChinaSoft 2025 Prototype System Competition — First Place (Rank 1/22)</li>
-  <li><em>2025.</em> China International College Students' Innovation Competition 2025 (Higher-Education Main Track) — National Silver Medal (top 0.01% of 6.19M projects) <br> 中国国际大学生创新大赛2025（互联网+）高教主赛道全国银奖（全国前0.01%，共619万参赛项目）</li>
-  <li><em>2025.</em> China International College Students' Innovation Competition 2025 (SEA) First Place <br> 中国国际大学生创新大赛2025（互联网+）国际项目东南亚赛区第一名</li>
-  <li><em>2024.</em> China International College Students' Innovation Competition 2024 Bronze Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目全国铜奖（全国前0.04%）</li>
-  <li><em>2024.</em> China International College Students' Innovation Competition 2024 (Shanghai) Silver Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目（上海赛区）专项赛银奖</li>
-  <li><em>2024.</em> National University of Singapore Best PhD Thesis Honourable Mention</li>
-  <li><em>2024.</em> National University of Singapore Dean's Graduate Research Excellence Award</li>
-  <li><em>2021.</em> National University of Singapore Research Achievement Award in 2021/2022 Sem 1</li>
-  <li><em>2020.</em> Top 1 student in NUS Statistics Batch 2020</li>
-  <li><em>2020.</em> Lijen Industrial Development Medal (Best Academic Exercise/Projects in the Discipline) in Academic Year 2019</li>
-  <li><em>2020.</em> NTUC Medal in Academic Year 2019</li>
-  <li><em>2020.</em> Saw Swee Hock Gold Medal in the Academic Year 2019</li>
-  <li><em>2020.</em> SNAS Award 2020 (Singapore National Academy of Science)</li>
+  <li><em>2024.</em> Best PhD Thesis Honourable Mention, National University of Singapore</li>
+  <li><em>2024.</em> Dean's Graduate Research Excellence Award, National University of Singapore</li>
+  <li><em>2021.</em> Research Achievement Award, National University of Singapore</li>
+  <li><em>2025.</em> CCF ChinaSoft 2025 Prototype System Competition, First Place (Rank 1/22)</li>
+  <li><em>2025.</em> CAICT Outstanding Case, 1st "Intelligent Software Testing Pioneer" Program (中国信息通信研究院首届智能化软件测试领航者典型案例)</li>
+  <li><em>2025.</em> China International College Students' Innovation Competition (中国国际大学生创新大赛), National Silver Medal (top 0.01% of 6.19M projects) and First Place in the Southeast Asia region</li>
+  <li><em>2024.</em> China International College Students' Innovation Competition (中国国际大学生创新大赛), National Bronze Medal (top 0.04%) and Silver Medal in the Shanghai region</li>
+  <li><em>2020.</em> Top student of NUS Statistics Batch 2020, with the Saw Swee Hock Gold Medal, Lijen Industrial Development Medal, NTUC Medal, and SNAS Award</li>
   </ul>
 </section>
 
@@ -254,7 +286,3 @@ redirect_from:
     <li>Reviewer — AAAI, NeurIPS, ICLR, CVPR, and IEEE Transactions on Information Forensics &amp; Security (TIFS).</li>
   </ul>
 </section>
-
-<footer class="page-footer-note">
-  <p>© 2026 Ruofan Liu. All rights reserved.</p>
-</footer>
