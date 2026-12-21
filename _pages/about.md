@@ -19,7 +19,7 @@ redirect_from:
 <header class="site-hero">
     <h1>Ruofan Liu (刘若凡)</h1>
     <p class="site-hero__subtitle">Research Fellow in Computer Science, National University of Singapore</p>
-    <p class="site-hero__subtitle">Incoming Tenure-track Associate Professor, Global College, Shanghai Jiao Tong University</p>
+    {% comment %}<p class="site-hero__subtitle">Incoming Tenure-track Associate Professor, Global College, Shanghai Jiao Tong University</p>{% endcomment %}
     <p class="site-hero__links">
       <a href="{{ base_path }}/files/Ruofan_Liu_CV.pdf"><i class="fa fa-file-pdf"></i> Curriculum Vitae</a>
     </p>
@@ -28,8 +28,10 @@ redirect_from:
 <section class="intro">
   <p>
     I am a Research Fellow in Computer Science at the National University of Singapore (NUS).
+    {% comment %}
     I will be joining the <a href="https://gc.sjtu.edu.cn/">Global College at Shanghai Jiao Tong University (SJTU)</a>
     as a tenure-track Associate Professor in February 2027.
+    {% endcomment %}
     I received my Ph.D. in Computer Science from NUS in 2024, under the supervision of
     <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>,
     and my B.S. in Statistics from NUS in 2020.
@@ -63,6 +65,7 @@ redirect_from:
   </p>
 </section>
 
+{% comment %}
 <section class="profile-section openings" id="openings">
   <h2>🎓 Openings</h2>
   <div class="openings-box">
@@ -100,11 +103,12 @@ redirect_from:
     </p>
   </div>
 </section>
+{% endcomment %}
 
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
-    <li><em>2026.12</em> &mdash; I will be joining the Global College at Shanghai Jiao Tong University as a tenure-track Associate Professor in February 2027, and I am looking for Master's and Ph.D. students. See <a href="#openings">Openings</a>.</li>
+    {% comment %}<li><em>2026.12</em> &mdash; I will be joining the Global College at Shanghai Jiao Tong University as a tenure-track Associate Professor in February 2027, and I am looking for Master's and Ph.D. students. See <a href="#openings">Openings</a>.</li>{% endcomment %}
     <li><em>2026.12</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
     <li><em>2026.08</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026.06</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
