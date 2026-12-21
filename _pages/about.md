@@ -132,7 +132,7 @@ redirect_from:
     <a href="images/drip-teaser.gif" class="image-popup" title="Prompt injection defense"><img src="images/drip-teaser.gif" alt="Prompt injection defense"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-title work-title">Prompt Injection Defense for LLM Agents (who gives the orders?)</span>
+    <span class="pub-title work-title">LLM Prompt Injection Defense</span>
     <p class="work-desc">LLM agents read emails, web pages, and tool outputs on behalf of their users. An attacker can hide an instruction in that content and take control of the agent. We build model-level defenses that teach the model to tell the user's instruction apart from instruction-like text inside the data, so the agent stays useful and still follows only its user.</p>
     <p class="work-refs">See <a href="{{ base_path }}/files/DRIP_paper.pdf">DRIP (CCS'26)</a>.</p>
   </div>
@@ -140,22 +140,22 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/phishintention-thumb.png" class="image-popup" title="Reference-based phishing detection"><img src="images/phishintention-thumb.png" alt="Reference-based phishing detection"></a>
+    <a href="images/phishintention-thumb.png" class="image-popup" title="Anti-Scam"><img src="images/phishintention-thumb.png" alt="Anti-Scam"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-title work-title">Reference-based Phishing Detection (is this really who it claims to be?)</span>
-    <p class="work-desc">A phishing page or email borrows the identity of a trusted brand. Instead of learning what past attacks look like, we check the claimed identity against a knowledge base of real brands and their domains, and explain every alert. Our systems have been deployed on live traffic at Singtel and integrated into the Huawei HarmonyOS browser.</p>
+    <span class="pub-title work-title">Anti-Scam</span>
+    <p class="work-desc">Phishing pages, emails, and online scams borrow the identity of a trusted brand. Instead of learning what past attacks look like, we check the claimed identity against a knowledge base of real brands and their domains, and explain every alert. Our systems have been deployed on live traffic at Singtel and integrated into the Huawei HarmonyOS browser.</p>
     <p class="work-refs">See <a href="https://www.usenix.org/system/files/sec21-lin.pdf">Phishpedia (USENIX Security'21)</a>, <a href="https://www.usenix.org/system/files/sec22-liu-ruofan.pdf">PhishIntention (USENIX Security'22)</a>, <a href="https://www.usenix.org/system/files/usenixsecurity23-liu-ruofan.pdf">DynaPhish (USENIX Security'23)</a>, <a href="https://www.usenix.org/system/files/usenixsecurity24-liu-ruofan.pdf">PhishLLM (USENIX Security'24)</a>, <a href="{{ base_path }}/files/pimref_paper.pdf">PiMRef (CCS'26)</a>.</p>
   </div>
 </li>
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/halligan-teaser.gif" class="image-popup" title="Human-like GUI agents"><img src="images/halligan-teaser.gif" alt="Human-like GUI agents"></a>
+    <a href="images/halligan-teaser.gif" class="image-popup" title="Computer Use Agent"><img src="images/halligan-teaser.gif" alt="Computer Use Agent"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-title work-title">Human-like GUI Agents (can a bot pass as a human?)</span>
-    <p class="work-desc">CAPTCHAs are the standard way to tell humans from bots, and phishing sites hide behind them to keep security crawlers out. We build vision-language agents that solve visual CAPTCHAs in a general way. They unmask phishing hidden behind CAPTCHAs, and they show that visual puzzles alone no longer separate humans from bots.</p>
+    <span class="pub-title work-title">Computer Use Agent</span>
+    <p class="work-desc">We build vision-language agents that operate a graphical interface the way a human does: they look at the screen, reason about the goal, and click, drag, and type. As a testbed, our agents solve visual CAPTCHAs in a general way. They unmask phishing sites hidden behind CAPTCHAs, and they show that visual puzzles alone no longer separate humans from bots.</p>
     <p class="work-refs">See <a href="https://www.usenix.org/system/files/usenixsecurity24-teoh.pdf">PhishDecloaker (USENIX Security'24)</a>, <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf">Halligan (USENIX Security'25)</a>.</p>
   </div>
 </li>
