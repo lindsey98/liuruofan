@@ -49,6 +49,17 @@ redirect_from:
   <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-600%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
 </section>
 
+<section class="profile-section openings">
+  <h2>🎓 Openings</h2>
+  <p>
+    <strong>I am looking for self-motivated students to work with me</strong> on
+    <strong>AI for Security</strong> (e.g., phishing and web threat detection, security agents) and
+    <strong>Security for AI</strong> (e.g., prompt injection defense, LLM and agent security).
+    If you are interested, please email me at liu.ruofan16[at]u[dot]nus[dot]edu with your CV and transcript,
+    and a short note on the topics you would like to work on.
+  </p>
+</section>
+
 <section class="profile-section education">
 <h2>📚 Education</h2>
   <ul>
