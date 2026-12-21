@@ -60,6 +60,10 @@ redirect_from:
     I study how to make agents follow their users' instructions while safely handling untrusted content from the web, tools, and memory.</li>
   </ol>
   <p>
+    I also work on <strong>AI for Software Engineering</strong>, such as GUI testing and code search,
+    and <strong>Explainable AI</strong>, such as debugging and visualizing how deep models learn.
+  </p>
+  <p>
     <strong>Contact</strong>: <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
   </p>
 </section>
