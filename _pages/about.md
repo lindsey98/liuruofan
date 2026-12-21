@@ -34,24 +34,22 @@ redirect_from:
 
 <section class="intro">
   <p>
-    I am a Research Fellow at the National University of Singapore (NUS), where I also completed my Ph.D.
-    under the supervision of <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>.
-    My research lies at the intersection of <strong>AI and security</strong>, covering both
-    <strong>AI for Security</strong> and <strong>Security for AI</strong>.
+    I am a Research Fellow in Computer Science at the National University of Singapore (NUS).
+    I received my Ph.D. in Computer Science from NUS in 2024, under the supervision of
+    <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>,
+    and my B.S. in Statistics from NUS in 2020.
   </p>
   <p>
-    People and machines act on claims. A web page claims to come from a bank, an automated visitor claims to be human,
-    and a tool output claims to be plain data. Attackers win when a claim does not match the facts and nobody checks.
-    My research turns security defense into <strong>claim verification</strong>. Instead of learning what attacks look like,
-    I check what is claimed against what can be verified. Attackers can reword a lure, but they cannot hide a claim
-    that contradicts the facts.
+    My research is about security in the age of AI. AI changes the threat landscape in two ways.
+    Attackers use <strong>AI as a weapon</strong> to produce convincing attacks at scale,
+    and AI systems themselves come <strong>under attack</strong> as people rely on them to act on their behalf.
   </p>
   <p id="research-interests">
-    My research focuses on making people and AI agents act only on verifiable facts, specializing in two areas:
+    My research aims to protect both people and AI systems, specializing in two areas:
   </p>
   <ol>
-    <li><strong>AI for Security</strong>: Detecting phishing websites, phishing emails, and online scams by checking the identity they claim against reference facts.</li>
-    <li><strong>Security for AI</strong>: Defending LLM agents against prompt injection and other attacks by separating the user's instruction from untrusted data.</li>
+    <li><strong>AI Misuse (AI for Security)</strong>: Defending people against AI-powered attacks, such as phishing and online scams.</li>
+    <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.</li>
   </ol>
 </section>
 
