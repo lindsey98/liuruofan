@@ -124,7 +124,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/pimref-thumb.png" class="image-popup" title="PimRef"><img src="images/pimref-thumb.png" alt="PimRef"></a>
+    <a href="images/pimref-teaser.png" class="image-popup" title="PimRef"><img src="images/pimref-teaser.png" alt="PimRef"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">ACM CCS 2026</span>
@@ -156,7 +156,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/phishllm-thumb.png" class="image-popup" title="PhishLLM"><img src="images/phishllm-thumb.png" alt="PhishLLM"></a>
+    <a href="images/PhishLLM.png" class="image-popup" title="PhishLLM"><img src="images/PhishLLM.png" alt="PhishLLM"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">USENIX Security 2024</span>
@@ -246,7 +246,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/drip-thumb.png" class="image-popup" title="DRIP"><img src="images/drip-thumb.png" alt="DRIP"></a>
+    <a href="images/drip-teaser.png" class="image-popup" title="DRIP"><img src="images/drip-teaser.png" alt="DRIP"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">ACM CCS 2026</span>
