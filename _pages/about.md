@@ -22,6 +22,8 @@ redirect_from:
     {% comment %}<p class="site-hero__subtitle">Incoming Tenure-track Associate Professor, Global College, Shanghai Jiao Tong University</p>{% endcomment %}
     <p class="site-hero__links">
       <a href="{{ base_path }}/files/Ruofan_Liu_CV.pdf"><i class="fa fa-file-pdf"></i> Curriculum Vitae</a>
+      &nbsp;·&nbsp;
+      <a href="{{ base_path }}/files/Ruofan_Liu_Research_Statement.pdf"><i class="fa fa-file-pdf"></i> Research Statement</a>
     </p>
 </header>
 
