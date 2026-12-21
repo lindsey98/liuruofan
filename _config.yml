@@ -6,10 +6,10 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 locale                   : "en-US"
-title                    : "Ruofan Liu's Personal Website"
+title                    : "Ruofan Liu"
 title_separator          : "-"
 name                     : &name "Ruofan Liu"
-description              : &description "Research Fellow@National University of Singapore"
+description              : &description "Research Fellow in Computer Science, National University of Singapore. AI for Security and Security for AI."
 url                      : https://lindsey98.github.io/liuruofan/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lindsey98/liuruofan"
@@ -81,7 +81,7 @@ analytics:
 author:
   name             : "Ruofan Liu"
   avatar           : "profile-photo-blue.jpg"
-  bio              : "Research Fellow@National University of Singapore"
+  bio              : "Research Fellow, National University of Singapore"
   location         : "Singapore"
   employer         : 
   pubmed           :

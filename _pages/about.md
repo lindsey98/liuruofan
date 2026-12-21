@@ -79,25 +79,31 @@ redirect_from:
     </p>
     <p>
       If you are interested, please email me at <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
-      with your CV and transcript, and a short note on the topics you would like to work on.
+      with the subject line <strong>[Prospective Student] Your Name</strong>, and include:
     </p>
+    <ul>
+      <li>your CV and transcript,</li>
+      <li>a short note on which research area interests you and why,</li>
+      <li>any prior research or project experience, such as papers, code, or reports.</li>
+    </ul>
   </div>
 </section>
 
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
-    <li><em>2026</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">research areas</a>.</li>
-    <li><em>2026</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
-    <li><em>2026</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
-    <li><em>2026</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
-    <li><em>2026</em> &mdash; Our paper <em>"XSearch: Explainable Code Search via Concept-to-Code Alignment"</em> is accepted at ISSTA 2026!</li>
+    <li><em>2026.12</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">research areas</a>.</li>
+    <li><em>2026.12</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
+    <li><em>2026.08</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
+    <li><em>2026.06</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
+    <li><em>2026.06</em> &mdash; Our paper <em>"XSearch: Explainable Code Search via Concept-to-Code Alignment"</em> is accepted at ISSTA 2026!</li>
   </ul>
 </section>
 
 <section class="profile-section publications">
 <h2>📝 Selected Publications</h2>
 
+<h3 class="pub-group">AI Misuse (AI for Security)</h3>
 <ul class="pub-list">
 
 <li class="pub-item">
@@ -119,17 +125,15 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/drip-thumb.png" class="image-popup" title="DRIP"><img src="images/drip-thumb.png" alt="DRIP"></a>
+    <a href="images/halligan-thumb.png" class="image-popup" title="Halligan"><img src="images/halligan-thumb.png" alt="Halligan"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-venue">ACM CCS 2026</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Zhiyong Huang, and Jin Song Dong.</span>
-    <span class="pub-title">DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion</span>
+    <span class="pub-venue">USENIX Security 2025</span>
+    <span class="pub-authors">Xiwen Teoh, Yun Lin, Siqi Li, <b>Ruofan Liu</b>, Avi Sollomoni, Yaniv Harel, and Jin Song Dong.</span>
+    <span class="pub-title">Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model</span>
     <div class="pub-links">
-      <a href="{{ base_path }}/files/DRIP_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
-      <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
+      <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
+      <a href="https://zenodo.org/records/15580923"><i class="fa fa-code"></i>Code</a>
     </div>
   </div>
 </li>
@@ -220,26 +224,42 @@ redirect_from:
 </li>
 
 </ul>
+
+<h3 class="pub-group">AI Security (Security for AI)</h3>
+<ul class="pub-list">
+
+<li class="pub-item">
+  <div class="pub-thumb">
+    <a href="images/drip-thumb.png" class="image-popup" title="DRIP"><img src="images/drip-thumb.png" alt="DRIP"></a>
+  </div>
+  <div class="pub-info">
+    <span class="pub-venue">ACM CCS 2026</span>
+    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Zhiyong Huang, and Jin Song Dong.</span>
+    <span class="pub-title">DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion</span>
+    <div class="pub-links">
+      <a href="{{ base_path }}/files/DRIP_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
+      <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
+      <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
+      <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
+    </div>
+  </div>
+</li>
+
+</ul>
 <p style="font-size: 0.92em;">See the <a href="{{ base_path }}/publications/">full list of publications</a>.</p>
 </section>
 
 <section class="profile-section awards">
 <h2>🏆 Awards</h2>
   <ul>
-  <li><em>2025.</em> CAICT (China Academy of Information and Communications Technology) — Outstanding Case, 1st "Intelligent Software Testing Pioneer" Program <br> 中国信息通信研究院"首届智能化软件测试领航者典型案例"</li>
-  <li><em>2025.</em> CCF ChinaSoft 2025 Prototype System Competition — First Place (Rank 1/22)</li>
-  <li><em>2025.</em> China International College Students' Innovation Competition 2025 (Higher-Education Main Track) — National Silver Medal (top 0.01% of 6.19M projects) <br> 中国国际大学生创新大赛2025（互联网+）高教主赛道全国银奖（全国前0.01%，共619万参赛项目）</li>
-  <li><em>2025.</em> China International College Students' Innovation Competition 2025 (SEA) First Place <br> 中国国际大学生创新大赛2025（互联网+）国际项目东南亚赛区第一名</li>
-  <li><em>2024.</em> China International College Students' Innovation Competition 2024 Bronze Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目全国铜奖（全国前0.04%）</li>
-  <li><em>2024.</em> China International College Students' Innovation Competition 2024 (Shanghai) Silver Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目（上海赛区）专项赛银奖</li>
-  <li><em>2024.</em> National University of Singapore Best PhD Thesis Honourable Mention</li>
-  <li><em>2024.</em> National University of Singapore Dean's Graduate Research Excellence Award</li>
-  <li><em>2021.</em> National University of Singapore Research Achievement Award in 2021/2022 Sem 1</li>
-  <li><em>2020.</em> Top 1 student in NUS Statistics Batch 2020</li>
-  <li><em>2020.</em> Lijen Industrial Development Medal (Best Academic Exercise/Projects in the Discipline) in Academic Year 2019</li>
-  <li><em>2020.</em> NTUC Medal in Academic Year 2019</li>
-  <li><em>2020.</em> Saw Swee Hock Gold Medal in the Academic Year 2019</li>
-  <li><em>2020.</em> SNAS Award 2020 (Singapore National Academy of Science)</li>
+  <li><em>2024.</em> Best PhD Thesis Honourable Mention, National University of Singapore</li>
+  <li><em>2024.</em> Dean's Graduate Research Excellence Award, National University of Singapore</li>
+  <li><em>2021.</em> Research Achievement Award, National University of Singapore</li>
+  <li><em>2025.</em> CCF ChinaSoft 2025 Prototype System Competition, First Place (Rank 1/22)</li>
+  <li><em>2025.</em> CAICT Outstanding Case, 1st "Intelligent Software Testing Pioneer" Program (中国信息通信研究院首届智能化软件测试领航者典型案例)</li>
+  <li><em>2025.</em> China International College Students' Innovation Competition (中国国际大学生创新大赛), National Silver Medal (top 0.01% of 6.19M projects) and First Place in the Southeast Asia region</li>
+  <li><em>2024.</em> China International College Students' Innovation Competition (中国国际大学生创新大赛), National Bronze Medal (top 0.04%) and Silver Medal in the Shanghai region</li>
+  <li><em>2020.</em> Top student of NUS Statistics Batch 2020, with the Saw Swee Hock Gold Medal, Lijen Industrial Development Medal, NTUC Medal, and SNAS Award</li>
   </ul>
 </section>
 
@@ -252,6 +272,15 @@ redirect_from:
     <li><em>2025.</em> Senior Program Committee — CIKM 2025.</li>
     <li><em>2023.</em> Program Committee — 28th IEEE Pacific Rim International Symposium on Dependable Computing (PRDC 2023).</li>
     <li>Reviewer — AAAI, NeurIPS, ICLR, CVPR, and IEEE Transactions on Information Forensics &amp; Security (TIFS).</li>
+  </ul>
+</section>
+
+<section class="profile-section talks">
+  <h2>🎤 Talks</h2>
+  <ul>
+    <li>Invited talk on our Phishpedia and PhishIntention work, hosted by
+    <a href="https://www.phanivadrevu.com/">Prof. Phani Vadrevu</a>.
+    <a href="https://youtu.be/jw6Y1NbQHDM">[Video]</a></li>
   </ul>
 </section>
 

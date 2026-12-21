@@ -356,3 +356,48 @@ $accent-color: #0046d5;
     margin-bottom: 0.35em;
   }
 }
+
+.openings-box ul {
+  margin: 0.25em 0 0;
+
+  li {
+    margin-bottom: 0.2em;
+  }
+}
+
+.pub-group {
+  margin: 1.25em 0 0.25em;
+  font-size: 1.05em;
+  color: $accent-color;
+}
+
+/* Publication area filter
+   ========================================================================== */
+
+.pub-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0.5em 0 1.25em;
+}
+
+.pub-filter__btn {
+  padding: 0.3em 0.8em;
+  border: 1px solid mix(#fff, $accent-color, 60%);
+  border-radius: 999px;
+  background-color: #fff;
+  color: $accent-color;
+  font-size: 0.85em;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    background-color: mix(#fff, $accent-color, 92%);
+  }
+
+  &.is-active {
+    background-color: $accent-color;
+    border-color: $accent-color;
+    color: #fff;
+  }
+}
