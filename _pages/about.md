@@ -233,7 +233,8 @@ redirect_from:
   <ul>
     <li><em>2027.</em> Publications Chair — ISSTA 2027.</li>
     <li><em>2027.</em> Program Committee — FSE 2027 and ASE 2027.</li>
-    <li><em>2026.</em> Program Committee — FSE 2026, NDSS MADWeb 2026, and CIKM 2026.</li>
+    <li><em>2026.</em> Senior Program Committee — CIKM 2026.</li>
+    <li><em>2026.</em> Program Committee — FSE 2026, NDSS MADWeb 2026, and HumSec 2026.</li>
     <li><em>2025.</em> Senior Program Committee — CIKM 2025.</li>
     <li><em>2023.</em> Program Committee — 28th IEEE Pacific Rim International Symposium on Dependable Computing (PRDC 2023).</li>
     <li>Reviewer — AAAI, NeurIPS, ICLR, CVPR, and IEEE Transactions on Information Forensics &amp; Security (TIFS).</li>
