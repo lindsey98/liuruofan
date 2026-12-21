@@ -46,14 +46,13 @@ redirect_from:
     I check what is claimed against what can be verified. Attackers can reword a lure, but they cannot hide a claim
     that contradicts the facts.
   </p>
-  <p>
-    I have published 13 CCF-A papers (9 as first author), including 8 papers at USENIX Security and ACM CCS (6 as first author).
-    Our phishing detectors are deployed on live traffic at Singtel, where they find more than 500 zero-day phishing sites
-    per day at 98% precision, and are integrated into the Huawei HarmonyOS browser. I am the lead author of several widely used
-    open-source systems, including
-    <a href="https://github.com/lindsey98/Phishpedia">Phishpedia</a> and
-    <a href="https://github.com/code-philia/PhishLLM">PhishLLM</a>.
+  <p id="research-interests">
+    My research focuses on making people and AI agents act only on verifiable facts, specializing in two areas:
   </p>
+  <ol>
+    <li><strong>AI for Security</strong>: Detecting phishing websites, phishing emails, and online scams by checking the identity they claim against reference facts.</li>
+    <li><strong>Security for AI</strong>: Defending LLM agents against prompt injection and other attacks by separating the user's instruction from untrusted data.</li>
+  </ol>
 </section>
 
 <section class="stats-bar">
@@ -66,7 +65,7 @@ redirect_from:
     <p>
       <strong>I am looking for self-motivated students to work with me</strong> on
       <strong>online anti-fraud</strong> and <strong>AI agent security</strong>
-      (see <a href="#research-interests">Research Interests</a> below).
+      (see <a href="#research-interests">research areas</a> above).
       Students with a background in security, machine learning, or software engineering are all welcome.
     </p>
     <p>
@@ -74,59 +73,6 @@ redirect_from:
       with your CV and transcript, and a short note on the topics you would like to work on.
     </p>
   </div>
-</section>
-
-<section class="profile-section research" id="research-interests">
-  <h2>🔬 Research Interests</h2>
-  <p>
-    I study security at the meeting point of three parties: attackers, users, and AI agents.
-    Each edge of the triangle is one research direction.
-  </p>
-  <figure class="research-figure">
-    <a href="images/research-landscape.png" class="image-popup" title="Research landscape"><img src="images/research-landscape.png" alt="Research landscape: attackers, users, and AI agents"></a>
-  </figure>
-  <ul class="research-list">
-    <li>
-      <span class="research-title">Reference-based Phishing and Scam Detection</span>
-      <span class="research-tag">AI misuse</span>
-      <p>Detecting phishing websites and emails by checking the identity they claim against reference facts.
-      A page that shows a bank logo but is hosted on an unrelated domain exposes a contradiction that no rewording can hide.</p>
-      <p class="research-works">Phishpedia (USENIX Security'21), PhishIntention (USENIX Security'22), DynaPhish (USENIX Security'23), PhishLLM (USENIX Security'24), PiMRef (ACM CCS'26)</p>
-    </li>
-    <li>
-      <span class="research-title">Human-like GUI Agents at the Human/Bot Boundary</span>
-      <span class="research-tag">AI as a human-like actor</span>
-      <p>Building vision-language agents that solve CAPTCHAs, both to unmask phishing hidden behind them
-      and to test whether visual puzzles still separate humans from bots.</p>
-      <p class="research-works">PhishDecloaker (USENIX Security'24), Halligan (USENIX Security'25)</p>
-    </li>
-    <li>
-      <span class="research-title">Security of LLM Agents</span>
-      <span class="research-tag">AI under attack</span>
-      <p>Defending LLM agents against indirect prompt injection by separating the user's instruction
-      from untrusted data inside the model, so that data informs the task but never commands it.</p>
-      <p class="research-works">DRIP (ACM CCS'26)</p>
-    </li>
-  </ul>
-  <h3>Ongoing and Future Directions</h3>
-  <ul class="research-list">
-    <li>
-      <span class="research-title">Online Anti-Fraud</span>
-      <span class="research-tag">protecting people</span>
-      <p>Moving from single pages and emails to the whole scam process: multi-turn scams such as investment and romance scams,
-      human factors behind why people trust a scam, and crypto and interface deception where what a user sees differs from what they sign.</p>
-    </li>
-    <li>
-      <span class="research-title">Agent Security</span>
-      <span class="research-tag">protecting AI agents</span>
-      <p>Protecting agents that shop, log in, and operate computers for their users: scams against agents such as fake shops and payment pages,
-      poisoned tools and long-term memory, and injection beyond text through screens and physical signs.</p>
-    </li>
-  </ul>
-  <p style="font-size: 0.92em;">
-    I have also worked on trustworthy and explainable deep learning (NeurIPS'22, ICLR'26, AAAI'22, IJCAI'22, ICSE'23)
-    and software engineering (ISSTA'25, ISSTA'26).
-  </p>
 </section>
 
 <section class="profile-section education">
@@ -141,7 +87,7 @@ redirect_from:
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
-    <li><em>2026</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">Research Interests</a>.</li>
+    <li><em>2026</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">research areas</a>.</li>
     <li><em>2026</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
     <li><em>2026</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
