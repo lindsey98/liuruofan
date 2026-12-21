@@ -109,7 +109,7 @@ redirect_from:
   <h2>🔥 News</h2>
   <ul class="news-list">
     {% comment %}<li><em>2026.12</em> &mdash; I will be joining the Global College at Shanghai Jiao Tong University as a tenure-track Associate Professor in February 2027, and I am looking for Master's and Ph.D. students. See <a href="#openings">Openings</a>.</li>{% endcomment %}
-    <li><em>2026.12</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
+    <li><em>2026.12</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027 and ASE 2027.</li>
     <li><em>2026.08</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026.06</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026.06</em> &mdash; Our paper <em>"XSearch: Explainable Code Search via Concept-to-Code Alignment"</em> is accepted at ISSTA 2026!</li>
@@ -232,7 +232,7 @@ redirect_from:
   <h2>💪 Service</h2>
   <ul>
     <li><em>2027.</em> Publications Chair — ISSTA 2027.</li>
-    <li><em>2027.</em> Program Committee — FSE 2027.</li>
+    <li><em>2027.</em> Program Committee — FSE 2027 and ASE 2027.</li>
     <li><em>2026.</em> Program Committee — FSE 2026, NDSS MADWeb 2026, and CIKM 2026.</li>
     <li><em>2025.</em> Senior Program Committee — CIKM 2025.</li>
     <li><em>2023.</em> Program Committee — 28th IEEE Pacific Rim International Symposium on Dependable Computing (PRDC 2023).</li>
