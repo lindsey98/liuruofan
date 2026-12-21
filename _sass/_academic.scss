@@ -329,3 +329,78 @@ $accent-color: #0046d5;
   font-size: 0.85em;
   color: lighten(#000, 50%);
 }
+
+/* Openings callout
+   ========================================================================== */
+
+.openings-box {
+  padding: 0.9em 1.1em;
+  border-left: 4px solid $accent-color;
+  border-radius: 4px;
+  background-color: mix(#fff, $accent-color, 94%);
+  line-height: 1.7;
+
+  p {
+    margin: 0 0 0.5em;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+/* Research interests
+   ========================================================================== */
+
+.research-figure {
+  margin: 0.75em auto 1em;
+  max-width: 620px;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.profile-section.research h3 {
+  margin: 1.25em 0 0.5em;
+  font-size: 1.05em;
+}
+
+.research-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+
+  li {
+    margin-bottom: 0.9em;
+    padding-left: 0.9em;
+    border-left: 3px solid mix(#fff, $accent-color, 70%);
+  }
+
+  p {
+    margin: 0.2em 0 0;
+    line-height: 1.6;
+  }
+
+  .research-title {
+    font-weight: 700;
+  }
+
+  .research-tag {
+    display: inline-block;
+    margin-left: 0.4em;
+    padding: 0.05em 0.5em;
+    border-radius: 3px;
+    background-color: mix(#fff, $accent-color, 88%);
+    color: $accent-color;
+    font-size: 0.8em;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .research-works {
+    color: lighten(#000, 40%);
+    font-size: 0.88em;
+  }
+}

@@ -25,38 +25,107 @@ redirect_from:
       <a href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&hl=en"><i class="fa fa-graduation-cap"></i> Google Scholar</a>
       &nbsp;·&nbsp;
       <a href="https://github.com/lindsey98/"><i class="fa fa-github"></i> GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="https://orcid.org/0009-0002-9440-3152"><i class="fa fa-id-badge"></i> ORCID</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:liu.ruofan16@u.nus.edu"><i class="fa fa-envelope"></i> Email</a>
     </p>
 </header>
 
 <section class="intro">
   <p>
-    I completed my Ph.D. at the National University of Singapore (NUS) under the supervision of
-    <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>.
-    My research lies at the intersection of <strong>artificial intelligence and web security</strong>,
-    with a particular focus on building trustworthy, vision-based systems for
-    <strong>phishing detection</strong>, <strong>GUI testing</strong>, <strong>LLM security</strong>, and <strong>reliable machine learning</strong>.
+    I am a Research Fellow at the National University of Singapore (NUS), where I also completed my Ph.D.
+    under the supervision of <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>.
+    My research lies at the intersection of <strong>AI and security</strong>, covering both
+    <strong>AI for Security</strong> and <strong>Security for AI</strong>.
   </p>
   <p>
-    My work has appeared at top-tier security, software engineering, and machine learning venues,
-    including USENIX Security, ISSTA, ICLR, and NeurIPS. I am the lead author of several widely used
-    open-source phishing detection systems, including
+    People and machines act on claims. A web page claims to come from a bank, an automated visitor claims to be human,
+    and a tool output claims to be plain data. Attackers win when a claim does not match the facts and nobody checks.
+    My research turns security defense into <strong>claim verification</strong>. Instead of learning what attacks look like,
+    I check what is claimed against what can be verified. Attackers can reword a lure, but they cannot hide a claim
+    that contradicts the facts.
+  </p>
+  <p>
+    I have published 13 CCF-A papers (9 as first author), including 8 papers at USENIX Security and ACM CCS (6 as first author).
+    Our phishing detectors are deployed on live traffic at Singtel, where they find more than 500 zero-day phishing sites
+    per day at 98% precision, and are integrated into the Huawei HarmonyOS browser. I am the lead author of several widely used
+    open-source systems, including
     <a href="https://github.com/lindsey98/Phishpedia">Phishpedia</a> and
     <a href="https://github.com/code-philia/PhishLLM">PhishLLM</a>.
   </p>
 </section>
 
 <section class="stats-bar">
-  <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-600%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
+  <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-800%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
 </section>
 
 <section class="profile-section openings">
   <h2>🎓 Openings</h2>
+  <div class="openings-box">
+    <p>
+      <strong>I am looking for self-motivated students to work with me</strong> on
+      <strong>online anti-fraud</strong> and <strong>AI agent security</strong>
+      (see <a href="#research-interests">Research Interests</a> below).
+      Students with a background in security, machine learning, or software engineering are all welcome.
+    </p>
+    <p>
+      If you are interested, please email me at <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
+      with your CV and transcript, and a short note on the topics you would like to work on.
+    </p>
+  </div>
+</section>
+
+<section class="profile-section research" id="research-interests">
+  <h2>🔬 Research Interests</h2>
   <p>
-    <strong>I am looking for self-motivated students to work with me</strong> on
-    <strong>AI for Security</strong> (e.g., phishing and web threat detection, security agents) and
-    <strong>Security for AI</strong> (e.g., prompt injection defense, LLM and agent security).
-    If you are interested, please email me at liu.ruofan16[at]u[dot]nus[dot]edu with your CV and transcript,
-    and a short note on the topics you would like to work on.
+    I study security at the meeting point of three parties: attackers, users, and AI agents.
+    Each edge of the triangle is one research direction.
+  </p>
+  <figure class="research-figure">
+    <a href="images/research-landscape.png" class="image-popup" title="Research landscape"><img src="images/research-landscape.png" alt="Research landscape: attackers, users, and AI agents"></a>
+  </figure>
+  <ul class="research-list">
+    <li>
+      <span class="research-title">Reference-based Phishing and Scam Detection</span>
+      <span class="research-tag">AI misuse</span>
+      <p>Detecting phishing websites and emails by checking the identity they claim against reference facts.
+      A page that shows a bank logo but is hosted on an unrelated domain exposes a contradiction that no rewording can hide.</p>
+      <p class="research-works">Phishpedia (USENIX Security'21), PhishIntention (USENIX Security'22), DynaPhish (USENIX Security'23), PhishLLM (USENIX Security'24), PiMRef (ACM CCS'26)</p>
+    </li>
+    <li>
+      <span class="research-title">Human-like GUI Agents at the Human/Bot Boundary</span>
+      <span class="research-tag">AI as a human-like actor</span>
+      <p>Building vision-language agents that solve CAPTCHAs, both to unmask phishing hidden behind them
+      and to test whether visual puzzles still separate humans from bots.</p>
+      <p class="research-works">PhishDecloaker (USENIX Security'24), Halligan (USENIX Security'25)</p>
+    </li>
+    <li>
+      <span class="research-title">Security of LLM Agents</span>
+      <span class="research-tag">AI under attack</span>
+      <p>Defending LLM agents against indirect prompt injection by separating the user's instruction
+      from untrusted data inside the model, so that data informs the task but never commands it.</p>
+      <p class="research-works">DRIP (ACM CCS'26)</p>
+    </li>
+  </ul>
+  <h3>Ongoing and Future Directions</h3>
+  <ul class="research-list">
+    <li>
+      <span class="research-title">Online Anti-Fraud</span>
+      <span class="research-tag">protecting people</span>
+      <p>Moving from single pages and emails to the whole scam process: multi-turn scams such as investment and romance scams,
+      human factors behind why people trust a scam, and crypto and interface deception where what a user sees differs from what they sign.</p>
+    </li>
+    <li>
+      <span class="research-title">Agent Security</span>
+      <span class="research-tag">protecting AI agents</span>
+      <p>Protecting agents that shop, log in, and operate computers for their users: scams against agents such as fake shops and payment pages,
+      poisoned tools and long-term memory, and injection beyond text through screens and physical signs.</p>
+    </li>
+  </ul>
+  <p style="font-size: 0.92em;">
+    I have also worked on trustworthy and explainable deep learning (NeurIPS'22, ICLR'26, AAAI'22, IJCAI'22, ICSE'23)
+    and software engineering (ISSTA'25, ISSTA'26).
   </p>
 </section>
 
@@ -64,8 +133,8 @@ redirect_from:
 <h2>📚 Education</h2>
   <ul>
   <li><em>2024.10 – Present.</em> Research Fellow in Computer Science, National University of Singapore (NUS). Research interest: AI for Web Security and LLM Security.</li>
-  <li><em>2021.01 – 2024.10.</em> Ph.D. in Computer Science, National University of Singapore (NUS). Supervisor: <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>.</li>
-  <li><em>2016.08 – 2020.06.</em> B.S. in Statistics, National University of Singapore (NUS). FYP Supervisor: <a href="https://alexxthiery.github.io/">Prof. Alexandre Thiéry</a>.</li>
+  <li><em>2021.01 – 2024.10.</em> Ph.D. in Computer Science, National University of Singapore (NUS). Supervisor: <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>. Best PhD Thesis Honourable Mention.</li>
+  <li><em>2016.08 – 2020.06.</em> B.S. in Statistics, National University of Singapore (NUS). GPA 4.98/5.0, ranked 1st in the cohort. FYP Supervisor: <a href="https://alexxthiery.github.io/">Prof. Alexandre Thiéry</a>.</li>
   </ul>
 </section>
 
@@ -243,6 +312,7 @@ redirect_from:
   <li><em>2025.</em> China International College Students' Innovation Competition 2025 (SEA) First Place <br> 中国国际大学生创新大赛2025（互联网+）国际项目东南亚赛区第一名</li>
   <li><em>2024.</em> China International College Students' Innovation Competition 2024 Bronze Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目全国铜奖（全国前0.04%）</li>
   <li><em>2024.</em> China International College Students' Innovation Competition 2024 (Shanghai) Silver Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目（上海赛区）专项赛银奖</li>
+  <li><em>2024.</em> National University of Singapore Best PhD Thesis Honourable Mention</li>
   <li><em>2024.</em> National University of Singapore Dean's Graduate Research Excellence Award</li>
   <li><em>2021.</em> National University of Singapore Research Achievement Award in 2021/2022 Sem 1</li>
   <li><em>2020.</em> Top 1 student in NUS Statistics Batch 2020</li>
@@ -264,6 +334,8 @@ redirect_from:
 <section class="profile-section service">
   <h2>💪 Service</h2>
   <ul>
+    <li><em>2027.</em> Publications Chair — ISSTA 2027.</li>
+    <li><em>2027.</em> Program Committee — FSE 2027.</li>
     <li><em>2026.</em> Program Committee — FSE 2026, NDSS MADWeb 2026, and CIKM 2026.</li>
     <li><em>2025.</em> Senior Program Committee — CIKM 2025.</li>
     <li><em>2023.</em> Program Committee — 28th IEEE Pacific Rim International Symposium on Dependable Computing (PRDC 2023).</li>
@@ -274,7 +346,8 @@ redirect_from:
 <section class="profile-section contact">
     <h2>📞 Contact</h2>
     <ul>
-      <li>Email: liu.ruofan16[at]u[dot]nus[dot]edu</li>
+      <li>Email: <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a></li>
+      <li>ORCID: <a href="https://orcid.org/0009-0002-9440-3152">0009-0002-9440-3152</a></li>
       <li>CV: <a href="{{ base_path }}/files/Ruofan_Liu_CV.pdf">Ruofan_Liu_CV.pdf</a></li>
       <li>GitHub: <a href="https://github.com/lindsey98/">github.com/lindsey98</a></li>
       <li>Google Scholar: <a href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&hl=en">scholar.google.com</a></li>
