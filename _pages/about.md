@@ -141,7 +141,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/halligan-thumb.png" class="image-popup" title="Halligan"><img src="images/halligan-thumb.png" alt="Halligan"></a>
+    <a href="images/halligan-teaser.png" class="image-popup" title="Halligan"><img src="images/halligan-teaser.png" alt="Halligan"></a>
   </div>
   <div class="pub-info">
     <span class="pub-venue">USENIX Security 2025</span>
