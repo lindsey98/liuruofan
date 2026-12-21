@@ -177,6 +177,14 @@ redirect_from:
 
 </section>
 
+<section class="profile-section advice">
+  <h2>💡 Advice for Students</h2>
+  <ul>
+    <li>How to read a paper: <a href="http://ccr.sigcomm.org/online/files/p83-keshavA.pdf">How to Read a Paper</a> by S. Keshav.</li>
+    <li>Why you would like to start (or not start) a Ph.D.: <a href="http://www.pgbovine.net/PhD-memoir.htm">The Ph.D. Grind</a> by Philip J. Guo.</li>
+  </ul>
+</section>
+
 <section class="profile-section awards">
 <h2>🏆 Awards</h2>
   <ul>
