@@ -140,7 +140,7 @@ redirect_from:
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/phishintention-thumb.png" class="image-popup" title="Anti-Scam"><img src="images/phishintention-thumb.png" alt="Anti-Scam"></a>
+    <a href="images/antiscam-teaser.gif" class="image-popup" title="Anti-Scam"><img src="images/antiscam-teaser.gif" alt="Anti-Scam"></a>
   </div>
   <div class="pub-info">
     <span class="pub-title work-title">Anti-Scam</span>
