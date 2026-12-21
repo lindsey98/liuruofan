@@ -58,6 +58,10 @@ redirect_from:
     <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.
     I study how to make agents follow their users' instructions while safely handling untrusted content from the web, tools, and memory.</li>
   </ol>
+  <div class="vision-figs">
+    <img src="images/vision-ai-misuse.png" alt="AI Misuse: attackers use the agent as a weapon">
+    <img src="images/vision-ai-security.png" alt="AI Security: attackers target the agent">
+  </div>
   <p>
     I also work on <strong>AI for Software Engineering</strong>, such as GUI testing and code search,
     and <strong>Explainable AI</strong>, such as debugging and visualizing how deep models learn.
@@ -119,101 +123,58 @@ redirect_from:
 </section>
 
 <section class="profile-section publications">
-<h2>📝 Selected Publications</h2>
+<h2>📝 Research Works</h2>
 
-<h3 class="pub-group">AI Misuse (AI for Security)</h3>
 <ul class="pub-list">
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/pimref-teaser.png" class="image-popup" title="PimRef"><img src="images/pimref-teaser.png" alt="PimRef"></a>
+    <a href="images/drip-teaser.gif" class="image-popup" title="Prompt injection defense"><img src="images/drip-teaser.gif" alt="Prompt injection defense"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-venue">ACM CCS 2026</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Yuxin Wang, Xiwen Teoh, Zhenkai Liang, Gongshen Liu, Haojin Zhu, and Jin Song Dong.</span>
-    <span class="pub-title">PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants</span>
-    <div class="pub-links">
-      <a href="{{ base_path }}/files/pimref_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="{{ base_path }}/files/Pimref_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
-      <a href="https://github.com/lindsey98/PhishEmail"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/lindsey98/PhishEmail/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PhishEmail?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-    </div>
+    <span class="pub-title work-title">LLM Prompt Injection Defense</span>
+    <p class="work-desc">LLM agents read emails, web pages, and tool outputs on behalf of their users. An attacker can hide an instruction in that content and take control of the agent. We build model-level defenses that teach the model to tell the user's instruction apart from instruction-like text inside the data, so the agent stays useful and still follows only its user.</p>
+    <p class="work-refs">See <a href="{{ base_path }}/files/DRIP_paper.pdf">DRIP (CCS'26)</a>.</p>
   </div>
 </li>
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/halligan-teaser.png" class="image-popup" title="Halligan"><img src="images/halligan-teaser.png" alt="Halligan"></a>
+    <a href="images/phishintention-thumb.png" class="image-popup" title="Anti-Scam"><img src="images/phishintention-thumb.png" alt="Anti-Scam"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2025</span>
-    <span class="pub-authors">Xiwen Teoh, Yun Lin, Siqi Li, <b>Ruofan Liu</b>, Avi Sollomoni, Yaniv Harel, and Jin Song Dong.</span>
-    <span class="pub-title">Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://zenodo.org/records/15580923"><i class="fa fa-code"></i>Code</a>
-    </div>
+    <span class="pub-title work-title">Anti-Scam</span>
+    <p class="work-desc">Phishing pages, emails, and online scams borrow the identity of a trusted brand. Instead of learning what past attacks look like, we check the claimed identity against a knowledge base of real brands and their domains, and explain every alert. Our systems have been deployed on live traffic at Singtel and integrated into the Huawei HarmonyOS browser.</p>
+    <p class="work-refs">See <a href="https://www.usenix.org/system/files/sec21-lin.pdf">Phishpedia (USENIX Security'21)</a>, <a href="https://www.usenix.org/system/files/sec22-liu-ruofan.pdf">PhishIntention (USENIX Security'22)</a>, <a href="https://www.usenix.org/system/files/usenixsecurity23-liu-ruofan.pdf">DynaPhish (USENIX Security'23)</a>, <a href="https://www.usenix.org/system/files/usenixsecurity24-liu-ruofan.pdf">PhishLLM (USENIX Security'24)</a>, <a href="{{ base_path }}/files/pimref_paper.pdf">PiMRef (CCS'26)</a>.</p>
   </div>
 </li>
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/phishintention-thumb.png" class="image-popup" title="PhishIntention"><img src="images/phishintention-thumb.png" alt="PhishIntention"></a>
+    <a href="images/halligan-teaser.gif" class="image-popup" title="Computer Use Agent"><img src="images/halligan-teaser.gif" alt="Computer Use Agent"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2022</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Xianglin Yang, Siang Hwee Ng, Dinil Mon Divakaran, Jin Song Dong.</span>
-    <span class="pub-title">Inferring Phishing Intention via Webpage Appearance and Dynamics: A Deep Vision Based Approach</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/sec22-liu-ruofan.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/lindsey98/PhishIntention"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/lindsey98/PhishIntention/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PhishIntention?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://youtu.be/yU7FrlSJ818"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
-    </div>
+    <span class="pub-title work-title">Computer Use Agent</span>
+    <p class="work-desc">We build vision-language agents that operate a graphical interface the way a human does: they look at the screen, reason about the goal, and click, drag, and type. As a testbed, our agents solve visual CAPTCHAs in a general way. They unmask phishing sites hidden behind CAPTCHAs, and they show that visual puzzles alone no longer separate humans from bots.</p>
+    <p class="work-refs">See <a href="https://www.usenix.org/system/files/usenixsecurity24-teoh.pdf">PhishDecloaker (USENIX Security'24)</a>, <a href="https://www.usenix.org/system/files/usenixsecurity25-teoh.pdf">Halligan (USENIX Security'25)</a>.</p>
   </div>
 </li>
 
 <li class="pub-item">
   <div class="pub-thumb">
-    <a href="images/phishpedia-thumb.png" class="image-popup" title="Phishpedia"><img src="images/phishpedia-thumb.png" alt="Phishpedia"></a>
+    <a href="images/deepvisualinsight-thumb.png" class="image-popup" title="Explainable AI"><img src="images/deepvisualinsight-thumb.png" alt="Explainable AI"></a>
   </div>
   <div class="pub-info">
-    <span class="pub-venue">USENIX Security 2021</span>
-    <span class="pub-authors">Yun Lin*, <b>Ruofan Liu</b>*, Dinil Mon Divakaran, Jun Yang Ng, Qing Zhou Chan, Yiwen Lu, Yuxuan Si, Fan Zhang, Jin Song Dong.</span>
-    <span class="pub-title">Phishpedia: A Hybrid Deep Learning Based Approach to Visually Identify Phishing Webpages</span>
-    <div class="pub-links">
-      <a href="https://www.usenix.org/system/files/sec21-lin.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="https://github.com/lindsey98/Phishpedia"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/lindsey98/Phishpedia/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/Phishpedia?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-      <a href="https://youtu.be/ZQOH1RW5DmY"><i class="fa fa-youtube-play" style="color:red"></i>Video</a>
-    </div>
+    <span class="pub-title work-title">Explainable AI and Its Applications</span>
+    <p class="work-desc">We build visual and interactive tools that explain how a deep model is trained and how the training data affects its predictions, and we apply these insights to software engineering tasks such as code search and GUI testing.</p>
+    <p class="work-refs">See <a href="https://arxiv.org/pdf/2605.16046">XSearch (ISSTA'26)</a>, <a href="https://openreview.net/pdf?id=jSs8CDsF0A">TrainRef (ICLR'26)</a>, <a href="https://conf.researchr.org/details/issta-2025/issta-2025-papers/34/GUIPilot-A-Consistency-based-Mobile-GUI-Testing-Approach-for-Detecting-Application-s">GUIPilot (ISSTA'25)</a>, <a href="https://papers.neurips.cc/paper_files/paper/2022/file/3322a9a72a1707de14badd5e552ff466-Paper-Conference.pdf">Empirical Influence Function (NeurIPS'22)</a>, <a href="https://ojs.aaai.org/index.php/AAAI/article/view/20473">DeepVisualInsight (AAAI'22)</a>.</p>
   </div>
 </li>
 
 </ul>
 
-<h3 class="pub-group">AI Security (Security for AI)</h3>
-<ul class="pub-list">
-
-<li class="pub-item">
-  <div class="pub-thumb">
-    <a href="images/drip-teaser.png" class="image-popup" title="DRIP"><img src="images/drip-teaser.png" alt="DRIP"></a>
-  </div>
-  <div class="pub-info">
-    <span class="pub-venue">ACM CCS 2026</span>
-    <span class="pub-authors"><b>Ruofan Liu</b>, Yun Lin, Zhiyong Huang, and Jin Song Dong.</span>
-    <span class="pub-title">DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion</span>
-    <div class="pub-links">
-      <a href="{{ base_path }}/files/DRIP_paper.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
-      <a href="{{ base_path }}/files/DRIP_Supplementary.pdf"><i class="fa fa-file-pdf"></i>Supplementary Materials</a>
-      <a href="https://github.com/lindsey98/PromptInjection"><i class="fa fa-github"></i>Code</a>
-      <a class="star-badge-link" href="https://github.com/lindsey98/PromptInjection/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PromptInjection?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a>
-    </div>
-  </div>
-</li>
-
-</ul>
 <p style="font-size: 0.92em;">See the <a href="{{ base_path }}/publications/">full list of publications</a>.</p>
+
 </section>
 
 <section class="profile-section awards">

@@ -410,3 +410,31 @@ $accent-color: #0046d5;
   border: 0;
   border-top: 1px solid mix(#fff, $accent-color, 75%);
 }
+
+.vision-figs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  justify-content: center;
+  margin: 1em 0 1.2em;
+
+  img {
+    width: 333px;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+.work-title {
+  font-size: 1.05em;
+  color: $accent-color;
+}
+
+.work-desc,
+.work-refs {
+  margin: 0.3em 0 0.4em;
+}
+
+.work-refs {
+  font-size: 0.92em;
+}
