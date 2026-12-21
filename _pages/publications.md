@@ -18,7 +18,7 @@ author_profile: true
   <button type="button" class="pub-filter__btn is-active" data-filter="all">All</button>
   <button type="button" class="pub-filter__btn" data-filter="misuse">AI Misuse (AI for Security)</button>
   <button type="button" class="pub-filter__btn" data-filter="security">AI Security (Security for AI)</button>
-  <button type="button" class="pub-filter__btn" data-filter="other">Others</button>
+  <button type="button" class="pub-filter__btn" data-filter="other">AI for Science</button>
 </div>
 
 <section class="publications">
