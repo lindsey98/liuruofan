@@ -141,6 +141,8 @@ redirect_from:
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
+    <li><em>2026</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">Research Interests</a>.</li>
+    <li><em>2026</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
     <li><em>2026</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026</em> &mdash; Our paper <em>"XSearch: Explainable Code Search via Concept-to-Code Alignment"</em> is accepted at ISSTA 2026!</li>
