@@ -25,42 +25,62 @@ redirect_from:
       <a href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&hl=en"><i class="fa fa-graduation-cap"></i> Google Scholar</a>
       &nbsp;·&nbsp;
       <a href="https://github.com/lindsey98/"><i class="fa fa-github"></i> GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="https://orcid.org/0009-0002-9440-3152"><i class="fa fa-id-badge"></i> ORCID</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:liu.ruofan16@u.nus.edu"><i class="fa fa-envelope"></i> Email</a>
     </p>
 </header>
 
 <section class="intro">
   <p>
-    I completed my Ph.D. at the National University of Singapore (NUS) under the supervision of
-    <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>.
-    My research lies at the intersection of <strong>artificial intelligence and web security</strong>,
-    with a particular focus on building trustworthy, vision-based systems for
-    <strong>phishing detection</strong>, <strong>GUI testing</strong>, <strong>LLM security</strong>, and <strong>reliable machine learning</strong>.
+    I am a Research Fellow in Computer Science at the National University of Singapore (NUS).
+    I received my Ph.D. in Computer Science from NUS in 2024, under the supervision of
+    <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>,
+    and my B.S. in Statistics from NUS in 2020.
   </p>
   <p>
-    My work has appeared at top-tier security, software engineering, and machine learning venues,
-    including USENIX Security, ISSTA, ICLR, and NeurIPS. I am the lead author of several widely used
-    open-source phishing detection systems, including
-    <a href="https://github.com/lindsey98/Phishpedia">Phishpedia</a> and
-    <a href="https://github.com/code-philia/PhishLLM">PhishLLM</a>.
+    My research is about security in the age of AI. AI changes the threat landscape in two ways.
+    Attackers use <strong>AI as a weapon</strong> to produce convincing attacks at scale,
+    and AI systems themselves come <strong>under attack</strong> as people rely on them to act on their behalf.
+  </p>
+  <p id="research-interests">
+    My research aims to protect both people and AI systems, specializing in two areas:
+  </p>
+  <ol>
+    <li><strong>AI Misuse (AI for Security)</strong>: Defending people against AI-powered attacks, such as phishing and online scams.</li>
+    <li><strong>AI Security (Security for AI)</strong>: Defending AI models and agents against attacks that manipulate them, such as prompt injection.</li>
+  </ol>
+  <p>
+    <strong>Contact</strong>: <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
   </p>
 </section>
 
 <section class="stats-bar">
-  <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-600%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
+  <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-800%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
 </section>
 
-<section class="profile-section education">
-<h2>📚 Education</h2>
-  <ul>
-  <li><em>2024.10 – Present.</em> Research Fellow in Computer Science, National University of Singapore (NUS). Research interest: AI for Web Security and LLM Security.</li>
-  <li><em>2021.01 – 2024.10.</em> Ph.D. in Computer Science, National University of Singapore (NUS). Supervisor: <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>.</li>
-  <li><em>2016.08 – 2020.06.</em> B.S. in Statistics, National University of Singapore (NUS). FYP Supervisor: <a href="https://alexxthiery.github.io/">Prof. Alexandre Thiéry</a>.</li>
-  </ul>
+<section class="profile-section openings">
+  <h2>🎓 Openings</h2>
+  <div class="openings-box">
+    <p>
+      <strong>I am looking for self-motivated students to work with me</strong> on
+      <strong>online anti-fraud</strong> and <strong>AI agent security</strong>
+      (see <a href="#research-interests">research areas</a> above).
+      Students with a background in security, machine learning, or software engineering are all welcome.
+    </p>
+    <p>
+      If you are interested, please email me at <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
+      with your CV and transcript, and a short note on the topics you would like to work on.
+    </p>
+  </div>
 </section>
 
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
+    <li><em>2026</em> &mdash; I am looking for self-motivated students to work on online anti-fraud and AI agent security. See <a href="#research-interests">research areas</a>.</li>
+    <li><em>2026</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
     <li><em>2026</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026</em> &mdash; Our paper <em>"XSearch: Explainable Code Search via Concept-to-Code Alignment"</em> is accepted at ISSTA 2026!</li>
@@ -212,17 +232,6 @@ redirect_from:
 <p style="font-size: 0.92em;">See the <a href="{{ base_path }}/publications/">full list of publications</a>.</p>
 </section>
 
-<section class="profile-section service">
-   <h2>⚒️ Tools and Systems</h2>
-        <ul>
-            <li><a href="https://github.com/lindsey98/Phishpedia" class="tool-name">Phishpedia</a>: the first reference-based phishing website detector. <a class="star-badge-link" href="https://github.com/lindsey98/Phishpedia/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/Phishpedia?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a></li>
-            <li><a href="https://github.com/lindsey98/PhishIntention" class="tool-name">PhishIntention</a>: a reference-based phishing detector modelling both brand intention and credential-taking intention. <a class="star-badge-link" href="https://github.com/lindsey98/PhishIntention/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/PhishIntention?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a></li>
-            <li><a href="https://github.com/code-philia/Dynaphish" class="tool-name">DynaPhish</a>: a complementary module for reference-based phishing detectors with brand knowledge expansion and counterfactual interaction. <a class="star-badge-link" href="https://github.com/code-philia/Dynaphish/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/Dynaphish?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a></li>
-            <li><a href="https://github.com/code-philia/PhishLLM" class="tool-name">PhishLLM</a>: an LLM-empowered phishing detector. <a class="star-badge-link" href="https://github.com/code-philia/PhishLLM/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/code-philia/PhishLLM?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a></li>
-            <li><a href="https://github.com/lindsey98/Influence_function_metric_learning" class="tool-name">Influence4Metric</a>: an influence-function-based explanation and debugging tool for deep metric learning tasks. <a class="star-badge-link" href="https://github.com/lindsey98/Influence_function_metric_learning/stargazers" target="_blank" rel="noopener"><img class="star-badge" src="https://img.shields.io/github/stars/lindsey98/Influence_function_metric_learning?style=flat-square&amp;logo=github&amp;logoColor=white&amp;label=stars&amp;color=0046d5" alt="GitHub stars"></a></li>
-        </ul>
-</section>
-
 <section class="profile-section awards">
 <h2>🏆 Awards</h2>
   <ul>
@@ -232,6 +241,7 @@ redirect_from:
   <li><em>2025.</em> China International College Students' Innovation Competition 2025 (SEA) First Place <br> 中国国际大学生创新大赛2025（互联网+）国际项目东南亚赛区第一名</li>
   <li><em>2024.</em> China International College Students' Innovation Competition 2024 Bronze Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目全国铜奖（全国前0.04%）</li>
   <li><em>2024.</em> China International College Students' Innovation Competition 2024 (Shanghai) Silver Medal <br> 中国国际大学生创新大赛2024（互联网+）国际项目（上海赛区）专项赛银奖</li>
+  <li><em>2024.</em> National University of Singapore Best PhD Thesis Honourable Mention</li>
   <li><em>2024.</em> National University of Singapore Dean's Graduate Research Excellence Award</li>
   <li><em>2021.</em> National University of Singapore Research Achievement Award in 2021/2022 Sem 1</li>
   <li><em>2020.</em> Top 1 student in NUS Statistics Batch 2020</li>
@@ -242,32 +252,16 @@ redirect_from:
   </ul>
 </section>
 
-<section class="profile-section patent">
-<h2>🏷 Patents</h2>
-<ul>
-  <li><em>2025.</em> Yun Lin, Guanjie Chen, Ruofei Ren, <b>Ruofan Liu</b>, Xiwen Teoh, Yuting Chen, Feng Yu, We Huang, Jinming Li, Liuhua Gong, Lili Gu. <em>GUI Software Testing System and Method Based on Requirement Design Drafts.</em> <b>CN202510267792.7</b></li>
-  <li><em>2020.</em> Yun Lin, <b>Ruofan Liu</b>, Dinil Mon Divakaran, Jun Yang Ng, and Jin Song Dong. <em>Phishpedia: Towards an Approach of Phishing Identification with Visual Explanation.</em> Provisional patent filed in Singapore (Trustwave, Singtel). <b>NO. 10202011155P</b></li>
-</ul>
-</section>
-
 <section class="profile-section service">
   <h2>💪 Service</h2>
   <ul>
+    <li><em>2027.</em> Publications Chair — ISSTA 2027.</li>
+    <li><em>2027.</em> Program Committee — FSE 2027.</li>
     <li><em>2026.</em> Program Committee — FSE 2026, NDSS MADWeb 2026, and CIKM 2026.</li>
     <li><em>2025.</em> Senior Program Committee — CIKM 2025.</li>
     <li><em>2023.</em> Program Committee — 28th IEEE Pacific Rim International Symposium on Dependable Computing (PRDC 2023).</li>
     <li>Reviewer — AAAI, NeurIPS, ICLR, CVPR, and IEEE Transactions on Information Forensics &amp; Security (TIFS).</li>
   </ul>
-</section>
-
-<section class="profile-section contact">
-    <h2>📞 Contact</h2>
-    <ul>
-      <li>Email: liu.ruofan16[at]u[dot]nus[dot]edu</li>
-      <li>CV: <a href="{{ base_path }}/files/Ruofan_Liu_CV.pdf">Ruofan_Liu_CV.pdf</a></li>
-      <li>GitHub: <a href="https://github.com/lindsey98/">github.com/lindsey98</a></li>
-      <li>Google Scholar: <a href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&hl=en">scholar.google.com</a></li>
-    </ul>
 </section>
 
 <footer class="page-footer-note">
