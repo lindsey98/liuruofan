@@ -284,15 +284,6 @@ redirect_from:
   </ul>
 </section>
 
-<section class="profile-section talks">
-  <h2>🎤 Talks</h2>
-  <ul>
-    <li>Invited talk on our Phishpedia and PhishIntention work, hosted by
-    <a href="https://www.phanivadrevu.com/">Prof. Phani Vadrevu</a>.
-    <a href="https://youtu.be/jw6Y1NbQHDM">[Video]</a></li>
-  </ul>
-</section>
-
 <footer class="page-footer-note">
   <p>© 2026 Ruofan Liu. All rights reserved.</p>
 </footer>
