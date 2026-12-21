@@ -19,22 +19,17 @@ redirect_from:
 <header class="site-hero">
     <h1>Ruofan Liu (刘若凡)</h1>
     <p class="site-hero__subtitle">Research Fellow in Computer Science, National University of Singapore</p>
+    <p class="site-hero__subtitle">Incoming Tenure-track Associate Professor, Global College, Shanghai Jiao Tong University</p>
     <p class="site-hero__links">
       <a href="{{ base_path }}/files/Ruofan_Liu_CV.pdf"><i class="fa fa-file-pdf"></i> Curriculum Vitae</a>
-      &nbsp;·&nbsp;
-      <a href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&hl=en"><i class="fa fa-graduation-cap"></i> Google Scholar</a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/lindsey98/"><i class="fa fa-github"></i> GitHub</a>
-      &nbsp;·&nbsp;
-      <a href="https://orcid.org/0009-0002-9440-3152"><i class="fa fa-id-badge"></i> ORCID</a>
-      &nbsp;·&nbsp;
-      <a href="mailto:liu.ruofan16@u.nus.edu"><i class="fa fa-envelope"></i> Email</a>
     </p>
 </header>
 
 <section class="intro">
   <p>
     I am a Research Fellow in Computer Science at the National University of Singapore (NUS).
+    I will be joining the <a href="https://gc.sjtu.edu.cn/">Global College at Shanghai Jiao Tong University (SJTU)</a>
+    as a tenure-track Associate Professor in February 2027.
     I received my Ph.D. in Computer Science from NUS in 2024, under the supervision of
     <a href="https://www.comp.nus.edu.sg/~dongjs/">Prof. Jin Song Dong</a>,
     and my B.S. in Statistics from NUS in 2020.
@@ -63,30 +58,42 @@ redirect_from:
     I also work on <strong>AI for Software Engineering</strong>, such as GUI testing and code search,
     and <strong>Explainable AI</strong>, such as debugging and visualizing how deep models learn.
   </p>
-  <p>
-    <strong>Contact</strong>: <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
-  </p>
-</section>
 
-<section class="stats-bar">
-  <a class="stat-badge" href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Citations-800%2B-0046d5?style=flat-square&amp;labelColor=2d3436&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar citations"></a>
+  <div class="intro-zh" lang="zh-CN">
+    <p>
+      我目前是新加坡国立大学 (NUS) 计算机系的 Research Fellow，将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授。我于 2024 年在 NUS 获得计算机科学博士学位，导师是 <a href="https://www.comp.nus.edu.sg/~dongjs/">Jin Song Dong 教授</a>，2020 年在 NUS 获得统计学学士学位。我的工作发表在安全、软件工程和机器学习领域的顶级会议上，包括 USENIX Security、ACM CCS、ISSTA、NeurIPS 和 ICLR。
+    </p>
+    <p>
+      我的研究关注 AI 时代的安全问题。AI 同时改变了攻击者和被攻击的对象。一方面，攻击者把 <strong>AI 当作武器</strong>。生成式模型让他们能以极低成本批量制造以假乱真的钓鱼网页、邮件和骗局，速度超过现有防御的更新。另一方面，<strong>AI 系统自身也成为攻击目标</strong>。当人们让 AI agent 代替自己阅读邮件、浏览网页和执行操作时，攻击者可以通过 agent 读到的内容来操纵它。我为这两类问题构建防御，并重视让研究成果在真实环境中落地。我们的钓鱼检测系统已部署在 Singtel 的线上流量中，并集成进华为鸿蒙浏览器。
+    </p>
+    <p>我的研究目标是同时保护人和 AI 系统，主要有两个方向：</p>
+    <ol>
+      <li><strong>AI 滥用 (AI for Security)</strong>：保护用户免受 AI 驱动的攻击，例如钓鱼和网络诈骗。我构建检测系统来核实一个网站或一条消息是否真的来自它所声称的身份，并向用户解释判断依据。</li>
+      <li><strong>AI 安全 (Security for AI)</strong>：保护 AI 模型和 agent 免受操纵类攻击，例如提示注入。我研究如何让 agent 忠实执行用户指令，同时安全地处理来自网页、工具和记忆的不可信内容。</li>
+    </ol>
+    <p>
+      此外，我也从事 <strong>AI for Software Engineering</strong> (如 GUI 测试和代码搜索) 和 <strong>Explainable AI</strong> (如调试和可视化深度模型的学习过程) 方面的研究。
+    </p>
+  </div>
+
+  <p>
+    <strong>Contact</strong>: liu.ruofan16@u[dot]nus[dot]edu
+  </p>
 </section>
 
 <section class="profile-section openings" id="openings">
   <h2>🎓 Openings</h2>
   <div class="openings-box">
     <p>
-      <strong>I will be joining the Global College at Shanghai Jiao Tong University (SJTU) in February 2027.</strong>
+      <strong>I will be joining the Global College at Shanghai Jiao Tong University (SJTU) as a tenure-track Associate Professor in February 2027.</strong>
       I am looking for self-motivated students to work with me on
       <strong>online anti-fraud</strong> and <strong>AI agent security</strong>
       (see <a href="#research-interests">research areas</a> above).
     </p>
-    <p><strong>Positions.</strong> I have openings for:</p>
-    <ul>
-      <li>Master's students,</li>
-      <li>international students,</li>
-      <li>Ph.D. students starting in Summer 2027.</li>
-    </ul>
+    <p>
+      <strong>Positions.</strong> I have openings for <strong>Master's students</strong> and <strong>Ph.D. students</strong>.
+      International students are welcome.
+    </p>
     <p><strong>Requirements.</strong></p>
     <ul>
       <li>A major in computer science, cyberspace security, software engineering, automation, communications, mathematics, statistics, or a related field.</li>
@@ -95,17 +102,37 @@ redirect_from:
       <li>Passion for research, and good English reading and writing skills.</li>
     </ul>
     <p>
-      <strong>How to apply.</strong> Please email me at <a href="mailto:liu.ruofan16@u.nus.edu">liu.ruofan16@u.nus.edu</a>
+      <strong>How to apply.</strong> Please email me at liu.ruofan16@u[dot]nus[dot]edu
       with the subject line <strong>[Prospective Student] Your Name</strong>, and include your CV, your transcript,
       and a short note on which research area interests you and why.
+      Admission itself goes through SJTU Global College. Please see its official
+      <a href="https://gc.sjtu.edu.cn/?p=69963">graduate admissions page</a> for the application process and deadlines.
     </p>
+    <hr class="openings-divider">
+    <div lang="zh-CN">
+      <p>
+        <strong>我将于 2027 年 2 月加入上海交通大学 Global College，担任长聘教轨副教授。</strong>
+        欢迎有自驱力的同学加入，一起做<strong>网络反诈</strong>和 <strong>AI agent 安全</strong>方向的研究 (见上文<a href="#research-interests">研究方向</a>)。
+      </p>
+      <p><strong>招生对象。</strong>招收<strong>硕士生</strong>和<strong>博士生</strong>，欢迎留学生申请。</p>
+      <p><strong>基本要求。</strong></p>
+      <ul>
+        <li>计算机、网络空间安全、软件工程、自动化、通信、数学统计等相关专业。</li>
+        <li>有扎实的编程基础 (Python)，了解机器学习或深度学习。</li>
+        <li>对大模型、Agent 安全有兴趣，愿意动手做实验。</li>
+        <li>对科研有热情，有良好的英文阅读与写作能力。</li>
+      </ul>
+      <p>
+        <strong>申请方式。</strong>请发邮件至 liu.ruofan16@u[dot]nus[dot]edu，标题写 <strong>[Prospective Student] 姓名</strong>，并附上简历、成绩单，以及一段说明你感兴趣的研究方向和原因的文字。正式录取需通过上海交通大学 Global College 的招生流程，具体流程和截止时间见 Global College 官网的<a href="https://gc.sjtu.edu.cn/?p=69963">研究生招生页面</a>。
+      </p>
+    </div>
   </div>
 </section>
 
 <section class="profile-section news">
   <h2>🔥 News</h2>
   <ul class="news-list">
-    <li><em>2026.12</em> &mdash; I will be joining the Global College at Shanghai Jiao Tong University in February 2027, and I am looking for Master's and Ph.D. students. See <a href="#openings">Openings</a>.</li>
+    <li><em>2026.12</em> &mdash; I will be joining the Global College at Shanghai Jiao Tong University as a tenure-track Associate Professor in February 2027, and I am looking for Master's and Ph.D. students. See <a href="#openings">Openings</a>.</li>
     <li><em>2026.12</em> &mdash; I will serve as the Publications Chair of ISSTA 2027 and as a PC member of FSE 2027.</li>
     <li><em>2026.08</em> &mdash; Our paper <em>"PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants"</em> is accepted at ACM CCS 2026!</li>
     <li><em>2026.06</em> &mdash; Our paper <em>"DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion"</em> is accepted at ACM CCS 2026!</li>
@@ -225,7 +252,7 @@ redirect_from:
   </div>
   <div class="pub-info">
     <span class="pub-venue">USENIX Security 2021</span>
-    <span class="pub-authors">Yun Lin#, <b>Ruofan Liu</b>#, Dinil Mon Divakaran, Jun Yang Ng, Qing Zhou Chan, Yiwen Lu, Yuxuan Si, Fan Zhang, Jin Song Dong.</span>
+    <span class="pub-authors">Yun Lin*, <b>Ruofan Liu</b>*, Dinil Mon Divakaran, Jun Yang Ng, Qing Zhou Chan, Yiwen Lu, Yuxuan Si, Fan Zhang, Jin Song Dong.</span>
     <span class="pub-title">Phishpedia: A Hybrid Deep Learning Based Approach to Visually Identify Phishing Webpages</span>
     <div class="pub-links">
       <a href="https://www.usenix.org/system/files/sec21-lin.pdf"><i class="fa fa-file-pdf"></i>Paper</a>
@@ -287,7 +314,3 @@ redirect_from:
     <li>Reviewer — AAAI, NeurIPS, ICLR, CVPR, and IEEE Transactions on Information Forensics &amp; Security (TIFS).</li>
   </ul>
 </section>
-
-<footer class="page-footer-note">
-  <p>© 2026 Ruofan Liu. All rights reserved.</p>
-</footer>

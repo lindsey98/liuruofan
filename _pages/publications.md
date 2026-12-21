@@ -12,7 +12,7 @@ author_profile: true
 
 <p>A full list is also available on my
 <a href="https://scholar.google.com/citations?user=g2M2UwsAAAAJ&hl=en">Google Scholar</a> profile.
-(<b>#</b> denotes equal contribution.)</p>
+(<b>*</b> denotes equal contribution.)</p>
 
 <div class="pub-filter" role="group" aria-label="Filter publications by research area">
   <button type="button" class="pub-filter__btn is-active" data-filter="all">All</button>
@@ -38,7 +38,7 @@ author_profile: true
                 <a href="https://lindsey98.github.io/liuruofan/files/DRIP_paper.pdf">[Paper]</a>
                 <a href="https://github.com/lindsey98/PromptInjection">[Code]</a>
                 </li>
-                <li data-area="se">Yiming Liu<strong>#</strong>, <strong>Ruofan Liu#</strong>, Yun Lin, Zicong Zhang, Weiyu Kong, Pengnian Qi, Xiao Cheng, Weinan Zhang, Qianxiang Wang, and Linpeng Huang.
+                <li data-area="se">Yiming Liu<strong>*</strong>, <strong>Ruofan Liu*</strong>, Yun Lin, Zicong Zhang, Weiyu Kong, Pengnian Qi, Xiao Cheng, Weinan Zhang, Qianxiang Wang, and Linpeng Huang.
                 "XSearch: Explainable Code Search via Concept-to-Code Alignment."
                 <em>ISSTA 2026.</em>
                 <a href="https://arxiv.org/pdf/2605.16046">[Paper]</a>
@@ -135,7 +135,7 @@ author_profile: true
         </ul>
         <h2>2021</h2>
         <ul>
-            <li data-area="misuse">Yun Lin<strong>#</strong>, <strong>Ruofan Liu#</strong>, Dinil Mon Divakaran, Jun Yang Ng, Qing Zhou Chan, Yiwen Lu, Yuxuan Si, Fan Zhang, and Jin Song Dong.
+            <li data-area="misuse">Yun Lin<strong>*</strong>, <strong>Ruofan Liu*</strong>, Dinil Mon Divakaran, Jun Yang Ng, Qing Zhou Chan, Yiwen Lu, Yuxuan Si, Fan Zhang, and Jin Song Dong.
             "Phishpedia: A Hybrid Deep Learning Based Approach to Visually Identify Phishing Webpages."
             <em>USENIX Security 2021.</em>
             <a href="https://www.usenix.org/system/files/sec21-lin.pdf">[Paper]</a>
